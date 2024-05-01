@@ -6,7 +6,7 @@ This document is organized into the following sections:
 - [**File Description**](#file-description)
 - [**Table Visualization & Data Relationships**](#table-visualization--data-relationships)
 
-# Details of the S3 Buckets
+## Details of the S3 Buckets
 Each client receives an S3 Bucket where data is organized into specific folders to ensure efficient management and quick access. The folder names reflect the types of data they contain, facilitating the identification and specific processing of each data set:
 
 ## Example
