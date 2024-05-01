@@ -6,7 +6,7 @@ This document is organized into the following sections:
 - [**File Description**](#file-description)
 - [**Table Visualization & Data Relationships**](#table-visualization--data-relationships)
 
-## Details of the S3 Buckets
+# Details of the S3 Buckets
 Each client receives an S3 Bucket where data is organized into specific folders to ensure efficient management and quick access. The folder names reflect the types of data they contain, facilitating the identification and specific processing of each data set:
 
 ## Example
@@ -22,16 +22,16 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 
 >**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/audiovisual-identifier-and-metadata/ /Demo/BB-Media --recursive`
 
-## File Description
+# File Description
 We provide a detailed description of the files contained in the `Sources` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](schemas-yml).
 
-### BBIDs
+## BBIDs
 | Field        | Type   | Description                                                               | Example                          |
 |--------------|--------|---------------------------------------------------------------------------|----------------------------------|
 | UID          | string | The ID created by BB which identifies a group of external IDs.            | f6343770f9212ebc396d74d21354ad33 |
 | ExternalIds  | array  | -                                                                         | [View More In ExternalIds](#externalids) |
 
-#### ExternalIds
+### ExternalIds
 | Field      | Type   | Description                                                   | Example                            |
 |------------|--------|---------------------------------------------------------------|------------------------------------|
 | UID        | string | The ID created by BB which identifies a group of external IDs.| f6343770f9212ebc396d74d21354ad33   |
@@ -41,7 +41,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | CreatedAt  | string | The time when the ID was inserted in our database.            | 2023-04-10T20:39:33Z               |
 | UpdatedAt  | string | The time when the ID was last updated in our database.        | 2024-04-21T04:59:04Z               |
 
-### SourcesContents
+## SourcesContents
 | Field         | Type    | Description                                     | Example     |
 |---------------|---------|-------------------------------------------------|-------------|
 | UID           | string  | Universal BB ID.                                | f6343770f9212ebc396d74d21354ad33 |
@@ -78,34 +78,34 @@ We provide a detailed description of the files contained in the `Sources` folder
 | UpdatedAt     | string  | Indicates when the record was updated.          | 2024-04-21T04:59:04Z |
 
 
-#### Crew
+### Crew
 | Field | Type   | Description | Example         |
 |-------|--------|-------------|-----------------|
 | Name  | string | -           | Michelle Rejwan |
 | Role  | string | -           | Producer        |
 
-#### Akas
+### Akas
 | Field    | Type   | Description | Example    |
 |----------|--------|-------------|------------|
 | Language | string | ISOAlpha2   | kr         |
 | Region   | string | ISOAlpha2   | KR         |
 | Title    | string | -           | 스타워즈-라이즈 오브 스카이워커 |
 
-#### Companies
+### Companies
 | Field   | Type   | Description | Example |
 |---------|--------|-------------|---------|
 | Country | string | ISOAlpha2   | US      |
 | Name    | string | -           | Lucasfilm Ltd. |
 | Type    | string | Production or distributor company.       | Production |
 
-#### Synopsis
+### Synopsis
 | Field       | Type   | Description | Example |
 |-------------|--------|-------------|---------|
 | Region      | string | ISOAlpha2   | JP      |
 | Language    | string | ISOAlpha2   | ja      |
 | Description | string | -           | かつて銀河に君臨していた祖父ダース・ベイダーに傾倒し... |
 
-#### Images
+### Images
 | Field    | Type   | Description | Example |
 |----------|--------|-------------|---------|
 | Type     | string | -           | `Poster` `Backdrop` `Thumbnail` `Logo` `null` |
@@ -113,7 +113,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | URL      | string | Original URL.         | `null`  |
 | BBURL    | string | Image URL hosted by BB.          | <img src="https://dlv.nyc3.digitaloceanspaces.com/images/db32LaOibwEliAmSL2jjDF6oDdj-154.jpg"/> |
 
-#### Videos
+### Videos
 | Field    | Type   | Description | Example     |
 |----------|--------|-------------|-------------|
 | Provider | string | -           | YouTube     |
@@ -121,13 +121,13 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Language | string | ISOAlpha2   | en          |
 | Type     | string | -           | Featurette  |
 
-#### ReleaseYears
+### ReleaseYears
 | Field   | Type    | Description | Example |
 |---------|---------|-------------|---------|
 | Country | string  | ISOAlpha2   | US      |
 | Year    | integer | -           | 2019    |
 
-#### Seasons
+### Seasons
 | Field    | Type    | Description          | Example   |
 |----------|---------|----------------------|-----------|
 | Number   | integer | Season number.       | 1         |
@@ -136,7 +136,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | SeasonId | integer | N/D                  | 333987    |
 | Title    | string  | N/D                  | Seasons 1 |
 
-### SourcesImages
+## SourcesImages
 | Field      | Type   | Description                                            | Example                          |
 |------------|--------|--------------------------------------------------------|----------------------------------|
 | UID        | string | Content ID by BB.                                      | f6343770f9212ebc396d74d21354ad33 |
@@ -147,13 +147,13 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Seasons    | array  | -                                                      | [View More In Seasons](#s-seasons) |
 | CreatedAt  | string | Indicates when the record was created in our database. | 2024-04-21T04:03:02Z             |
 
-#### S-Images
+## S-Images
 | Field    | Type   | Description | Example                                       |
 |----------|--------|-------------|-----------------------------------------------|
 | Type     | string | -           | `Poster` `Backdrop` `Thumbnail` `Logo` `null` |
 | ImageUrl | string | -           | <img src="https://dlv.nyc3.digitaloceanspaces.com/images/jOzrELAzFxtMx2I4uDGHOotdfsS-154.jpg"> |
 
-#### S-Seasons
+## S-Seasons
 | Field    | Type   | Description   | Example                                         |
 |----------|--------|---------------|-------------------------------------------------|
 | ID       | string | -             | 125919                                          |
@@ -161,26 +161,26 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Images   | array  | -             | [View More In Season Images](#season-images)    |
 | Episodes | array  | -             | [View More In Episodes](#episodes)              |
 
-#### Season Images
+### Season Images
 | Field    | Type   | Description | Example                                       |
 |----------|--------|-------------|-----------------------------------------------|
 | Type     | string | -           | `Poster` `Backdrop` `Thumbnail` `Logo` `null` |
 | ImageUrl | string | -           | <img src="https://dlv.nyc3.digitaloceanspaces.com/images/ozHgksxrAu3uzi7axD1XavC58To-154.jpg" /> |
 
-#### Episodes
+### Episodes
 | Field    | Type   | Description    | Example                                       |
 |----------|--------|----------------|-----------------------------------------------|
 | ID       | integer| -              | 1818809                                       |
 | Number   | integer| Episode number.| 1                                             |
 | Images   | array  | -              | [View More In Episode Images](#episode-images)|
 
-#### Episode Images
+### Episode Images
 | Field    | Type   | Description | Example        |
 |----------|--------|-------------|----------------|
 | Type     | string | -           | `Still`        |
 | ImageUrl | string | -           | <img src="https://dlv.nyc3.digitaloceanspaces.com/images/fe8vz1SEVQkwOe4XBUcFNrg6oxu-154.jpg" /> |
 
-### SourcesPopularity
+## SourcesPopularity
 | Field           | Type    | Description                                            | Example                  |
 |-----------------|---------|--------------------------------------------------------|--------------------------|
 | UID             | string  | Hash identifying the movie or series universally.      | f6343770f9212ebc396d74d21354ad33 |
@@ -190,7 +190,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | MetacriticScore | integer | Metacritic score as shown in the external provider.    | `null`                   |
 | CreatedAt       | string  | Indicates when the record was created in our database. | 2024-04-21T00:00:00Z     |
 
-### SourcesRatings
+## SourcesRatings
 | Field     | Type    | Description                                            | Example                  |
 |-----------|---------|--------------------------------------------------------|--------------------------|
 | UID       | string  | Hash identifying the movie or series universally.      | f6343770f9212ebc396d74d21354ad33 |
@@ -200,7 +200,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Score     | number  | Average score in the external provider.                | 6.4                      |
 | CreatedAt | string  | Indicates when the record was created in our database. | 2024-04-21T00:00:00Z     |
 
-## Table Visualization & Data Relationships
+# Table Visualization & Data Relationships
 We include tables to clearly visualize the relationships and key fields in each JSONL file and analyze how the various files interrelate to provide a complete view of the overall `Audiovisual Identifiers & Metadata` product data model.
 
 You can obtain the relationships between all BB Media products in this [link](/File%20Relationships/relationships.md).
