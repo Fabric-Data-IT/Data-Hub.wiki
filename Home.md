@@ -59,7 +59,7 @@ Our advanced algorithm aims to standardize different products by unifying conten
 - Information is updated on a weekly basis
 - Comprehensive collection from multiple sources to ensure accuracy and relevance
 
-🚀 For more information on schemas and to access our S3 buckets, please [click here](/Audiovisual%20Identifier%20%26%20Metadata/aim-schemas.md).
+🚀 For more information on schemas and to access our S3 buckets, please [click here](https://github.com/BB-Media-IT/Data-Hub/wiki/Audiovisual-Identifiers-&-Metadata).
 
 ***
 
