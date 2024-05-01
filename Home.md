@@ -41,12 +41,9 @@ Here's what you can find in our S3 and Dashboards:
 - [Streaming Availability & Content Pulse](#streaming-availability--content-pulse)
 - [Top Ten](#top-ten)
 
-
-👋 For more information and pricing details, please feel free to [click here](mailto:hello@bb-media.com?subject=Let's%20Unlock%20Amazing%20Deals%20Together!)! We'd love to help you.
-
 ***
 
-## Audiovisual Identifiers & Metadata
+## Audiovisual Identifiers & Metadata | 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Audiovisual-Identifiers-&-Metadata).
 Our advanced algorithm aims to standardize different products by unifying content identifiers, allowing for streamlined metadata across our offerings. Updated weekly, it gathers information from various sources to generate our universal identification code known as BB UID.
 
 ### Features
@@ -59,11 +56,9 @@ Our advanced algorithm aims to standardize different products by unifying conten
 - Information is updated on a weekly basis
 - Comprehensive collection from multiple sources to ensure accuracy and relevance
 
-🚀 For more information on schemas and to access our S3 buckets, please [click here](https://github.com/BB-Media-IT/Data-Hub/wiki/Audiovisual-Identifiers-&-Metadata).
-
 ***
 
-## Awards
+## Awards | 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Awards).
 Our Awards tracking service monitors over 140 accolades in the audiovisual industry to reveal the winners and nominees among movies, series, actors, and actresses. This data is blended with streaming availability information to pinpoint which platforms feature these acclaimed titles.
 
 ### Features
@@ -75,13 +70,9 @@ Our Awards tracking service monitors over 140 accolades in the audiovisual indus
 - Regular updates following major award announcements
 - Cross-referenced data for accurate platform availability
 
-🚀 For more information on schemas and to access our S3 buckets, please [click here](/Awards/awards-schemas.md).
-
-📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20Awards%20dashboards.)
-
 ***
 
-## Content Tracker & Coming Soon
+## Content Tracker & Coming Soon | 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Content-Tracker-&-Coming-Soon).
 Stay ahead of the curve with our Content Tracker & Coming Soon service, meticulously curated to follow the lifecycle of content. Our analysts work tirelessly, sourcing information from Official Press Rooms and monitoring relevant news daily to provide comparative insights. We integrate normalized variables into our interactive databases for a streamlined experience.
 
 ### Features
@@ -94,13 +85,9 @@ Stay ahead of the curve with our Content Tracker & Coming Soon service, meticulo
 - Weekly updates to keep you informed about the latest developments
 - Wide-ranging insights into upcoming content across various platforms
 
-🚀 For more information on schemas and to access our S3 buckets, please [click here](/Content%20Tracker%20&%20Upcoming%20Titles/ct-schemas.md).
-
-📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20Content%20Tracker%20dashboards.)
-
 ***
 
-## Distributors
+## Distributors | 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Distributors).
 Discover what titles are being distributed by the leading Distributors and production companies.
 
 ### Features
@@ -108,7 +95,7 @@ Discover what titles are being distributed by the leading Distributors and produ
 
 ***
 
-## Hits
+## Hits | 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Hits).
 Discover HITS, our groundbreaking DEMAND metric, a composite indicator designed to gauge content demand and popularity across markets and streaming services. This country-level data is enhanced with BB Media's intelligent metadata for an unmatched analytics experience.
 
 ### Features
@@ -121,13 +108,9 @@ Discover HITS, our groundbreaking DEMAND metric, a composite indicator designed 
 - Frequent updates to reflect dynamic content demand
 - Data scope covers a multitude of countries and services
 
-🚀 For more information on schemas and to access our S3 buckets, please [click here](/Hits/hits-schemas.md).
-
-📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20Hits%20dashboards.)
-
 ***
 
-## Livestreaming & Fast Channels
+## Livestreaming & Fast Channels | 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Livestreaming-&-Fast-Channels).
 Explore the breadth of live streaming and FAST channels with BB Media's dual-level analysis. First, we provide a comprehensive directory of existing channels, essential variables, and keywords. Next, we delve into the programming of leading web-based FAST streaming services, identifying major sports leagues and teams.
 
 ### Features
@@ -140,11 +123,9 @@ Explore the breadth of live streaming and FAST channels with BB Media's dual-lev
 - Regular updates to directory and programming analysis
 - Focus on key sports leagues and teams for targeted insights
 
-🚀 For more information on schemas and to access our S3 buckets, please [click here](/Livestreaming%20&%20Fast%20Channels/ls-schemas.md).
-
 ***
 
-## Online Media Essentials
+## Online Media Essentials | 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Online-Media-Essentials).
 Online surveys on the OTT market and trends, from the user's viewpoint.
 
 Track business models evolution , number of users per leading streaming platform, audience preferences and behavior, assessment of attributes, and trends per market.
@@ -165,11 +146,9 @@ Gain access to this essential online media consumption database and stay ahead o
 - +27 Modules for analysis.
 - Updated every quarter.
 
-📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20OME%20dashboards.)
-
 ***
 
-## Platform Essentials
+## Platform Essentials | 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Platform-Essentials).
 Uncover the Ultimate Guide to Every Streaming Service Globally.
 Dive into details about platform types and genres, revenue models, launch dates, countries of origin, ownership, and much more.
 
@@ -184,11 +163,9 @@ Dive into details about platform types and genres, revenue models, launch dates,
 - Weekly update.
 - Constant search for new platforms.
 
-📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20Platform%20Essentials%20dashboards.)
-
 ***
 
-## Prices, Plans & Bundles
+## Prices, Plans & Bundles | 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Prices,-Plans-&-Bundles).
 Gain insights into how streaming platforms expand their user base through bundling with companies in every market. Expose their commercial strategies by monitoring real-time data on Prices, Plans, Commercial Alliances (bundles), Offers, Devices, and Functionalities. Includes screenshots capturing all surveyed variables and any changes observed.
 
 ### Features
@@ -201,13 +178,9 @@ Gain insights into how streaming platforms expand their user base through bundli
 - Real-time data updates to stay ahead in the market
 - In-depth coverage of streaming platforms worldwide
 
-🚀 For more information on schemas and to access our S3 buckets, please [click here](/Platforms,%20Plans%20&%20Bundles/ppb-schemas.md).
-
-📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20PPB%20dashboards.)
-
 ***
 
-## Streaming Availability & Content Pulse
+## Streaming Availability & Content Pulse | 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Streaming-Availability-&-Content-Pulse).
 Discover a comprehensive database of movies, series, and episodes available on-demand (OD) in more than 200 regions. Our offering includes a detailed breakdown of business models such as SVOD, AVOD, TVOD, and TVE. **Content Pulse** provides normalized metadata, while 'Streaming Availability' offers raw data, showcasing how each service communicates its content with universal IDs and enriched with BB Media’s intelligent metadata.
 
 ### Features
@@ -228,7 +201,3 @@ Discover a comprehensive database of movies, series, and episodes available on-d
 - `Screengrab` Coverage on-deman
 - `Screengrab` Weekly updates
 - `Top Ten` Weekly updates to ensure the most current content rankings
-
-🚀 For more information on schemas and to access our S3 buckets, please [click here](/Streaming%20Availability%20&%20Content%20Pulse/sa-schemas.md).
-
-📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20Content%20Pulse%20dashboards.)
