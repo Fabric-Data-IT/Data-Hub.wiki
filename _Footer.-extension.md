@@ -1,10 +1,1 @@
-<div style="display: flex;">
-  <div style="flex: 50%;">
-    <!-- Contenido de la columna 1 -->
-    Texto o contenido para la primera columna.
-  </div>
-  <div style="flex: 50%;">
-    <!-- Contenido de la columna 2 -->
-    Texto o contenido para la segunda columna.
-  </div>
-</div>
+👋 For more information and pricing details, please feel free to [click here](mailto:hello@bb-media.com?subject=Let%27s%20Unlock%20Amazing%20Deals%20Together!)! We'd love to help you.
