@@ -1,1 +1,1 @@
-👋 For more information and pricing details, please feel free to [click here](mailto:hello@bb-media.com?subject=Let%27s%20Unlock%20Amazing%20Deals%20Together!)! We'd love to help you.
+We're here to help! For more information and detailed pricing, please [email us](mailto:hello@bb-media.com?subject=Let%27s%20Unlock%20Amazing%20Deals%20Together!). Looking for insights rather than just raw data? We'd love to help you.
