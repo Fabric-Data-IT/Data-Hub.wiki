@@ -147,13 +147,13 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Seasons    | array  | -                                                      | [View More In Seasons](#s-seasons) |
 | CreatedAt  | string | Indicates when the record was created in our database. | 2024-04-21T04:03:02Z             |
 
-## S-Images
+### S-Images
 | Field    | Type   | Description | Example                                       |
 |----------|--------|-------------|-----------------------------------------------|
 | Type     | string | -           | `Poster` `Backdrop` `Thumbnail` `Logo` `null` |
 | ImageUrl | string | -           | <img src="https://dlv.nyc3.digitaloceanspaces.com/images/jOzrELAzFxtMx2I4uDGHOotdfsS-154.jpg"> |
 
-## S-Seasons
+### S-Seasons
 | Field    | Type   | Description   | Example                                         |
 |----------|--------|---------------|-------------------------------------------------|
 | ID       | string | -             | 125919                                          |
@@ -161,20 +161,20 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Images   | array  | -             | [View More In Season Images](#season-images)    |
 | Episodes | array  | -             | [View More In Episodes](#episodes)              |
 
-### Season Images
+#### Season Images
 | Field    | Type   | Description | Example                                       |
 |----------|--------|-------------|-----------------------------------------------|
 | Type     | string | -           | `Poster` `Backdrop` `Thumbnail` `Logo` `null` |
 | ImageUrl | string | -           | <img src="https://dlv.nyc3.digitaloceanspaces.com/images/ozHgksxrAu3uzi7axD1XavC58To-154.jpg" /> |
 
-### Episodes
+#### Episodes
 | Field    | Type   | Description    | Example                                       |
 |----------|--------|----------------|-----------------------------------------------|
 | ID       | integer| -              | 1818809                                       |
 | Number   | integer| Episode number.| 1                                             |
 | Images   | array  | -              | [View More In Episode Images](#episode-images)|
 
-### Episode Images
+##### Episode Images
 | Field    | Type   | Description | Example        |
 |----------|--------|-------------|----------------|
 | Type     | string | -           | `Still`        |
