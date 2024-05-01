@@ -17,14 +17,14 @@ We are focused. We are experts. We innovate. We act fast. We are thorough. We de
   margin=0>
 </p>
 
-## Companies thath trust in us
+# Companies thath trust in us
 ![image](https://github.com/BB-Media-IT/ClientScriptHub/assets/4085605/c2df7aca-cf33-4006-9541-3256c1f97abd)
 
-## BB Media coverage
+# BB Media coverage
 
 ![image](https://github.com/BB-Media-IT/ClientScriptHub/assets/4085605/8c82551a-5f0c-4fd0-b730-1efb86fd0ed5)
 
-## Data Hub
+# Data Hub
 Welcome to your go-to resource for media insights and data analytics, housed securely in our S3 Data Lake! Our Data Hub serves as a central repository for comprehensive data and in-depth analysis across a spectrum of streaming services and media content. Whether you're diving into market trends, scouting for content availability, or exploring strategic media insights, our Data Hub provides a suite of projects tailored to meet a diverse range of needs within the media landscape.
 
 Here's what you can find in our S3 and Dashboards:
@@ -44,7 +44,7 @@ Here's what you can find in our S3 and Dashboards:
 
 👋 For more information and pricing details, please feel free to [click here](mailto:hello@bb-media.com?subject=Let's%20Unlock%20Amazing%20Deals%20Together!)! We'd love to help you.
 
----
+***
 
 ## Audiovisual Identifiers & Metadata
 Our advanced algorithm aims to standardize different products by unifying content identifiers, allowing for streamlined metadata across our offerings. Updated weekly, it gathers information from various sources to generate our universal identification code known as BB UID.
@@ -61,7 +61,7 @@ Our advanced algorithm aims to standardize different products by unifying conten
 
 🚀 For more information on schemas and to access our S3 buckets, please [click here](/Audiovisual%20Identifier%20%26%20Metadata/aim-schemas.md).
 
----
+***
 
 ## Awards
 Our Awards tracking service monitors over 140 accolades in the audiovisual industry to reveal the winners and nominees among movies, series, actors, and actresses. This data is blended with streaming availability information to pinpoint which platforms feature these acclaimed titles.
@@ -79,7 +79,7 @@ Our Awards tracking service monitors over 140 accolades in the audiovisual indus
 
 📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20Awards%20dashboards.)
 
----
+***
 
 ## Content Tracker & Coming Soon
 Stay ahead of the curve with our Content Tracker & Coming Soon service, meticulously curated to follow the lifecycle of content. Our analysts work tirelessly, sourcing information from Official Press Rooms and monitoring relevant news daily to provide comparative insights. We integrate normalized variables into our interactive databases for a streamlined experience.
@@ -98,14 +98,15 @@ Stay ahead of the curve with our Content Tracker & Coming Soon service, meticulo
 
 📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20Content%20Tracker%20dashboards.)
 
----
+***
+
 ## Distributors
 Discover what titles are being distributed by the leading Distributors and production companies.
 
 ### Features
 ### Updates & Coverage
 
----
+***
 
 ## Hits
 Discover HITS, our groundbreaking DEMAND metric, a composite indicator designed to gauge content demand and popularity across markets and streaming services. This country-level data is enhanced with BB Media's intelligent metadata for an unmatched analytics experience.
@@ -124,7 +125,7 @@ Discover HITS, our groundbreaking DEMAND metric, a composite indicator designed 
 
 📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20Hits%20dashboards.)
 
----
+***
 
 ## Livestreaming & Fast Channels
 Explore the breadth of live streaming and FAST channels with BB Media's dual-level analysis. First, we provide a comprehensive directory of existing channels, essential variables, and keywords. Next, we delve into the programming of leading web-based FAST streaming services, identifying major sports leagues and teams.
@@ -141,7 +142,7 @@ Explore the breadth of live streaming and FAST channels with BB Media's dual-lev
 
 🚀 For more information on schemas and to access our S3 buckets, please [click here](/Livestreaming%20&%20Fast%20Channels/ls-schemas.md).
 
----
+***
 
 ## Online Media Essentials
 Online surveys on the OTT market and trends, from the user's viewpoint.
@@ -166,7 +167,7 @@ Gain access to this essential online media consumption database and stay ahead o
 
 📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20OME%20dashboards.)
 
----
+***
 
 ## Platform Essentials
 Uncover the Ultimate Guide to Every Streaming Service Globally.
@@ -185,7 +186,7 @@ Dive into details about platform types and genres, revenue models, launch dates,
 
 📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20Platform%20Essentials%20dashboards.)
 
----
+***
 
 ## Prices, Plans & Bundles
 Gain insights into how streaming platforms expand their user base through bundling with companies in every market. Expose their commercial strategies by monitoring real-time data on Prices, Plans, Commercial Alliances (bundles), Offers, Devices, and Functionalities. Includes screenshots capturing all surveyed variables and any changes observed.
@@ -204,7 +205,7 @@ Gain insights into how streaming platforms expand their user base through bundli
 
 📊 For more information on dashboards, please [click here](mailto:hello@bb-media.com?subject=I%20want%20to%20learn%20more%20about%20PPB%20dashboards.)
 
----
+***
 
 ## Streaming Availability & Content Pulse
 Discover a comprehensive database of movies, series, and episodes available on-demand (OD) in more than 200 regions. Our offering includes a detailed breakdown of business models such as SVOD, AVOD, TVOD, and TVE. **Content Pulse** provides normalized metadata, while 'Streaming Availability' offers raw data, showcasing how each service communicates its content with universal IDs and enriched with BB Media’s intelligent metadata.
