@@ -1,20 +1,20 @@
 This document details the schemas used to manage the `Audiovisual Identifiers & Metadata` product data. During the delivery process, a specific S3 Bucket is created for each client. In each of these buckets, we have a main folder containing files in JSONL format. This folder is named `Sources`. Additionally, within this folder, there is a subfolder named `latest`, where the latest snapshot of the `Metadata BB` database is stored.
 
-## Document Structure
+# Document Structure
 This document is organized into the following sections:
 
 - [**File Description**](#file-description)
 - [**Table Visualization & Data Relationships**](#table-visualization--data-relationships)
 
-## Details of the S3 Buckets
+# Details of the S3 Buckets
 Each client receives an S3 Bucket where data is organized into specific folders to ensure efficient management and quick access. The folder names reflect the types of data they contain, facilitating the identification and specific processing of each data set:
 
-#### Example: 
+## Example
 - `s3://bucket-client/Sources`
 
 This folder contains a `latest` subfolder, which is periodically updated with the latest available snapshot, ensuring that customers always have access to the latest information.
 
-#### Update frequency and scope
+## Update frequency and scope
 - The update of data in S3 Bucket is daily. 
 - The scope is defined according to the needs of each customer, guaranteeing at least `Metadata BB`.
 
