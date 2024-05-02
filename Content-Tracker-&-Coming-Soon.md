@@ -96,7 +96,7 @@ We provide a detailed description of the files contained in the `Content Tracker
 | UID | string | Hash identifying the movie or series universally. | bf93af1a28a2ae518684242c62026117|
 | ExternalIds | array | IDs from external databases that are mapped to the UID assigned to the movie or series.| [View More In ExternalIds](#externalids)|
 | Type | string | The content type as it is assigned by the platform. | Movie |
-| ReleaseType | string | Indicates the cadence of episode releases. Possible values are: All At Once - the complete season is made available at the same time. Daily - episodes are released daily. Weekly - episodes are released weekly. Weekly (Preview) - the first two episodes are released simultaneously, the rest on a weekly basis.| `null` |
+| ReleaseType | string | Indicates the cadence of episode releases. Possible values are: `All At Once` - the complete season is made available at the same time. `Daily` - episodes are released daily. `Weekly` - episodes are released weekly. `Weekly (Preview)` - the first two episodes are released simultaneously, the rest on a weekly basis.| `null` |
 | Seasons | array | Este campo representa la información relacionada con seasons. | [View More In Seasons](#seasons) |
 | Source | string | News article URL that is the source for the data. | https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-in-april-2023-03-19/" |
 | Duration | integer | The content runtime in minutes. | `null` |
@@ -119,8 +119,8 @@ We provide a detailed description of the files contained in the `Content Tracker
 
 | Field            | Type    | Description | Example |
 | ---------------- | ------- | ----------- | ------- |
-| Number | integer | Season number. |  |
-| Episodes | integer | Number of episodes in the season. |  |
+| Number | integer | Season number. | 1 |
+| Episodes | integer | Number of episodes in the season. | 8 |
 
 # Table Visualization & Data Relationships
 We include tables to clearly visualize the relationships and key fields in each JSONL file and analyze how the various files interrelate to provide a complete view of the overall `Content Tracker & Coming Soon` product data model.
