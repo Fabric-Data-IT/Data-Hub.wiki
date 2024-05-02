@@ -26,21 +26,21 @@ We provide a detailed description of the files contained in the `Awards` folder,
 ## Awards
 Field           | Type    | Description                                                    | Example 
 ----------------|---------|----------------------------------------------------------------|--- 
-UID             | string  | The ID created by BB which identifies a group of external IDs. | f6343770f9212ebc396d74d21354ad33 
-Event           | string  | No description provided. | 
-Territory       | string  | No description provided. | 
-Year            | integer | No description provided. | 
-Category        | string  | No description provided. | 
-Subcategory     | string  | No description provided. | 
-WinnerOrNominee | string  | No description provided. | 
-Title           | string  | No description provided. | 
-EpisodeTitle    | string  | No description provided. | 
-CotentType      | string  | No description provided. | 
-ImdbIdContent   | string  | No description provided. | 
-DataPerson      | array   | No description provided. | [View More In DataPerson](#dataperson)
+UID             | string  | The ID created by BB which identifies a group of external IDs. | a223062d1f50e0731a66bd087aadfb91
+Event           | string  | Awards event. | AACTA Awards
+Territory       | string  | Awards event location. | Australia
+Year            | integer | Awards event year. | 2012
+Category        | string  | Awards catregory. | Special Award
+Subcategory     | string  | Awards subcategory. | AFI Members' Choice Award
+WinnerOrNominee | string  | Winner or Nominee. | `Nominee` `Winner`
+Title           | string  | Title of content. | Mad Bastards 
+EpisodeTitle    | string  | Episode title | `null`
+CotentType      | string  | Content Type | `movie` `series`
+ImdbIdContent   | string  | IMDb Id | tt1787758
+DataPerson      | array   | Nominated data | [View More In DataPerson](#dataperson)
 
 ### DataPerson
 Field  | Type   | Description              | Example 
 -------|--------|--------------------------|--- 
-Name   | string | No description provided. | 
-ImdbId | string | No description provided. |  
+Name   | string | Name of person | Bob Connolly 
+ImdbId | string | IMDb Id of person | nm0175264  
