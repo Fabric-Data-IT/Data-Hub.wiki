@@ -89,10 +89,7 @@ We provide a detailed description of the files contained in the `Content Tracker
 | AvailabilityDay | string | - | 2023-04-01T00:00:00 |
 | URL | string | - | https://www.netflix.com/title/60000769 |
 | Year | integer | Original release year. | `null` |
-| Classification | string | Incoming title classification. Possible values:
-  premiere: Titles reasing this year.
-  returning: New episodes or season for an existing series.
-  library: Older titles that become available on the platform.| `premiere` `returning` `library` |
+| Classification | string | Incoming title classification. Possible values: `premiere`: Titles reasing this year. `returning`: New episodes or season for an existing series. `library`: Older titles that become available on the platform.| `null` |
 | UID | string | Hash identifying the movie or series universally. | bf93af1a28a2ae518684242c62026117|
 | ExternalIds | array | IDs from external databases that are mapped to the UID assigned to the movie or series.| [View More In ExternalIds](#externalids)|
 | Type | string | The content type as it is assigned by the platform. | Movie |
