@@ -25,6 +25,42 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 # File Description
 We provide a detailed description of the files contained in the `Content Tracker & Coming Soon` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Content%20Tracker%20%26%20Coming%20Soon).
 
+## ContentTracker
+
+| Field            | Type    | Description | Example |
+| ---------------- | ------- | ----------- | ------- |
+| BASED_ON_BOOK_VIDEOGAME | string | Este campo representa la información relacionada con based_on_book_videogame. |  |
+| CHANNEL_OTT | array | Este campo representa la información relacionada con channel_ott. |  |
+| CONTENT_NAME | string | Este campo representa la información relacionada con content_name. |  |
+| CONTENT_TYPE | string | Este campo representa la información relacionada con content_type. |  |
+| COUNTRY_OF_PRODUCTION | array | Este campo representa la información relacionada con country_of_production. |  |
+| COUNTRY_OF_THE_ORIGINAL_CONTENT | array | Este campo representa la información relacionada con country_of_the_original_content. |  |
+| DATE | string | Este campo representa la información relacionada con date. | 2020-01-13 |
+| DISTRIBUTION_COMPANY | array | Este campo representa la información relacionada con distribution_company. |  |
+| DISTRIBUTION_COMPANY_OF_THE_ORIGINAL_CONTENT | array | Este campo representa la información relacionada con distribution_company_of_the_original_content. |  |
+| DISTRIBUTION_COUNTRY_IES | array | Este campo representa la información relacionada con distribution_country_ies. |  |
+| EPISODES | integer | Este campo representa la información relacionada con episodes. |  |
+| GENRE | string | Este campo representa la información relacionada con genre. |  |
+| ID_CONTENT | integer | Este campo representa la información relacionada con id_content. |  |
+| ID_IMDb | string | Este campo representa la información relacionada con id_imdb. |  |
+| ID_NEWS | integer | Este campo representa la información relacionada con id_news. |  |
+| LINK | string | Este campo representa la información relacionada con link. |  |
+| MINUTES | integer | Este campo representa la información relacionada con minutes. |  |
+| MULTIPLATFORM | string | Este campo representa la información relacionada con multiplatform. |  |
+| NAME_OF_ORIGINAL_CONTENT | array | Este campo representa la información relacionada con name_of_original_content. |  |
+| PRODUCTION_COMPANY | array | Este campo representa la información relacionada con production_company. |  |
+| PRODUCTION_COMPANY_OF_THE_ORIGINAL_CONTENT | array | Este campo representa la información relacionada con production_company_of_the_original_content. |  |
+| PRODUCTION_TYPE | string | Este campo representa la información relacionada con production_type. |  |
+| REGION | array | Este campo representa la información relacionada con region. |  |
+| RELEASE_DATE | string | Este campo representa la información relacionada con release_date. | 2020-01-13 |
+| SEASONS | array | Este campo representa la información relacionada con seasons. |  |
+| STAGE | string | Este campo representa la información relacionada con stage. |  |
+| SUBGENRE | array | Este campo representa la información relacionada con subgenre. |  |
+| SYNOPSIS | string | Este campo representa la información relacionada con synopsis. |  |
+| TYPE_OF_AGREEMENT | string | Este campo representa la información relacionada con type_of_agreement. |  |
+| TYPE_OF_BUSINESS | array | Este campo representa la información relacionada con type_of_business. |  |
+| TYPE_OF_PLATFORM | array | Este campo representa la información relacionada con type_of_platform. |  |
+| TYPE_OF_RELEASE | string | Este campo representa la información relacionada con type_of_release. |  |
 
 # Table Visualization & Data Relationships
 We include tables to clearly visualize the relationships and key fields in each JSONL file and analyze how the various files interrelate to provide a complete view of the overall `Content Tracker & Coming Soon` product data model.
