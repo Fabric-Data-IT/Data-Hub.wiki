@@ -44,7 +44,8 @@ Here's what you can find in our S3 and Dashboards:
 ***
 
 ## Audiovisual Identifiers & Metadata
-#### 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Audiovisual-Identifiers-&-Metadata).
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Audiovisual-Identifiers-&-Metadata).
+
 Our advanced algorithm aims to standardize different products by unifying content identifiers, allowing for streamlined metadata across our offerings. Updated weekly, it gathers information from various sources to generate our universal identification code known as BB UID.
 
 ### Features
@@ -60,7 +61,8 @@ Our advanced algorithm aims to standardize different products by unifying conten
 ***
 
 ## Awards
-#### 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Awards).
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Awards).
+
 Our Awards tracking service monitors over 140 accolades in the audiovisual industry to reveal the winners and nominees among movies, series, actors, and actresses. This data is blended with streaming availability information to pinpoint which platforms feature these acclaimed titles.
 
 ### Features
@@ -75,7 +77,8 @@ Our Awards tracking service monitors over 140 accolades in the audiovisual indus
 ***
 
 ## Content Tracker & Coming Soon
-#### 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Content-Tracker-&-Coming-Soon).
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Content-Tracker-&-Coming-Soon).
+
 Stay ahead of the curve with our Content Tracker & Coming Soon service, meticulously curated to follow the lifecycle of content. Our analysts work tirelessly, sourcing information from Official Press Rooms and monitoring relevant news daily to provide comparative insights. We integrate normalized variables into our interactive databases for a streamlined experience.
 
 ### Features
@@ -91,16 +94,15 @@ Stay ahead of the curve with our Content Tracker & Coming Soon service, meticulo
 ***
 
 ## Distributors
-#### 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Distributors).
-Discover what titles are being distributed by the leading Distributors and production companies.
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Distributors).
 
-### Features
-### Updates & Coverage
+Discover what titles are being distributed by the leading Distributors and production companies.
 
 ***
 
 ## Hits
-#### 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Hits).
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Hits).
+
 Discover HITS, our groundbreaking DEMAND metric, a composite indicator designed to gauge content demand and popularity across markets and streaming services. This country-level data is enhanced with BB Media's intelligent metadata for an unmatched analytics experience.
 
 ### Features
@@ -116,7 +118,8 @@ Discover HITS, our groundbreaking DEMAND metric, a composite indicator designed 
 ***
 
 ## Livestreaming & Fast Channels
-#### 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Livestreaming-&-Fast-Channels).
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Livestreaming-&-Fast-Channels).
+
 Explore the breadth of live streaming and FAST channels with BB Media's dual-level analysis. First, we provide a comprehensive directory of existing channels, essential variables, and keywords. Next, we delve into the programming of leading web-based FAST streaming services, identifying major sports leagues and teams.
 
 ### Features
@@ -132,7 +135,8 @@ Explore the breadth of live streaming and FAST channels with BB Media's dual-lev
 ***
 
 ## Online Media Essentials
-#### 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Online-Media-Essentials).
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Online-Media-Essentials).
+
 Online surveys on the OTT market and trends, from the user's viewpoint.
 
 Track business models evolution , number of users per leading streaming platform, audience preferences and behavior, assessment of attributes, and trends per market.
@@ -156,7 +160,8 @@ Gain access to this essential online media consumption database and stay ahead o
 ***
 
 ## Platform Essentials
-#### 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Platform-Essentials).
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Platform-Essentials).
+
 Uncover the Ultimate Guide to Every Streaming Service Globally.
 Dive into details about platform types and genres, revenue models, launch dates, countries of origin, ownership, and much more.
 
@@ -174,7 +179,8 @@ Dive into details about platform types and genres, revenue models, launch dates,
 ***
 
 ## Prices, Plans & Bundles
-#### 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Prices,-Plans-&-Bundles).
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Prices,-Plans-&-Bundles).
+
 Gain insights into how streaming platforms expand their user base through bundling with companies in every market. Expose their commercial strategies by monitoring real-time data on Prices, Plans, Commercial Alliances (bundles), Offers, Devices, and Functionalities. Includes screenshots capturing all surveyed variables and any changes observed.
 
 ### Features
@@ -190,7 +196,8 @@ Gain insights into how streaming platforms expand their user base through bundli
 ***
 
 ## Streaming Availability & Content Pulse
-#### 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Streaming-Availability-&-Content-Pulse).
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Streaming-Availability-&-Content-Pulse).
+
 Discover a comprehensive database of movies, series, and episodes available on-demand (OD) in more than 200 regions. Our offering includes a detailed breakdown of business models such as SVOD, AVOD, TVOD, and TVE. **Content Pulse** provides normalized metadata, while 'Streaming Availability' offers raw data, showcasing how each service communicates its content with universal IDs and enriched with BB Media’s intelligent metadata.
 
 ### Features
