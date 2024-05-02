@@ -17,7 +17,7 @@ We are focused. We are experts. We innovate. We act fast. We are thorough. We de
   margin=0>
 </p>
 
-# Companies thath trust in us
+# Companies that trust us
 ![image](https://github.com/BB-Media-IT/ClientScriptHub/assets/4085605/c2df7aca-cf33-4006-9541-3256c1f97abd)
 
 # BB Media coverage
