@@ -48,7 +48,7 @@ We provide a detailed description of the files contained in the `Content Tracker
 | MINUTES | integer | - | `null` |
 | MULTIPLATFORM | string | - | `null` |
 | NAME_OF_ORIGINAL_CONTENT | array | - |  |
-| PRODUCTION_COMPANY | array | Este campo representa la información relacionada con production_company. |  |
+| PRODUCTION_COMPANY | array | - | ["Sinking Ship Entertainment", "Jane Goodall Institute"] |
 | PRODUCTION_COMPANY_OF_THE_ORIGINAL_CONTENT | array | - | `null` |
 | PRODUCTION_TYPE | string | - | `null` |
 | REGION | array | - | ["North America"] |
@@ -81,36 +81,39 @@ We provide a detailed description of the files contained in the `Content Tracker
 
 | Field            | Type    | Description | Example |
 | ---------------- | ------- | ----------- | ------- |
-| PlatformId | integer | ID for the platform. The ID refers to the platform across all available territories.
- |  |
+| PlatformId | integer | ID for the platform. The ID refers to the platform across all available territories.| 651 |
 | PlatformCode | string | Code identifying the platform and the territory. | us.netflix |
-| PlatformName | string | Official name of the platform. |  |
-| PlatformCountry | string | Country ISO 3166-1 alpha-2 code. | IE |
-| Title | string | - |  |
-| AvailabilityDay | string | - | 2017-07-21 17:32:28+00:00 |
-| URL | string | - |  |
-| Year | integer | Original release year. |  |
+| PlatformName | string | Official name of the platform. | Netflix |
+| PlatformCountry | string | Country ISO 3166-1 alpha-2 code. | US |
+| Title | string | - | Marnie |
+| AvailabilityDay | string | - | 2023-04-01T00:00:00 |
+| URL | string | - | https://www.netflix.com/title/60000769 |
+| Year | integer | Original release year. | `null` |
 | Classification | string | Incoming title classification. Possible values:
   premiere: Titles reasing this year.
   returning: New episodes or season for an existing series.
-  library: Older titles that become available on the platform.
- |  |
-| UID | string | Hash identifying the movie or series universally. | 3037d326dcfb6bf35f72b09edfb5b114 |
-| ExternalIds | array | IDs from external databases that are mapped to the UID assigned to the movie or series.
- | [View More In ExternalIds](#externalids) |
-
+  library: Older titles that become available on the platform.| `premiere` `returning` `library` |
+| UID | string | Hash identifying the movie or series universally. | bf93af1a28a2ae518684242c62026117|
+| ExternalIds | array | IDs from external databases that are mapped to the UID assigned to the movie or series.| [View More In ExternalIds](#externalids)|
+| Type | string | The content type as it is assigned by the platform. | Movie |
+| ReleaseType | string | Indicates the cadence of episode releases. Possible values are: All At Once - the complete season is made available at the same time. Daily - episodes are released daily. Weekly - episodes are released weekly. Weekly (Preview) - the first two episodes are released simultaneously, the rest on a weekly basis.| `null` |
+| Seasons | array | Este campo representa la información relacionada con seasons. | [View More In Seasons](#seasons) |
+| Source | string | News article URL that is the source for the data. | https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-in-april-2023-03-19/" |
+| Duration | integer | The content runtime in minutes. | `null` |
+| IsOriginal | boolean | Indicates whether the show is original to the platform. | `false` `true` `null` |
+| Genres | array | - | ["Crime","Drama","Mystery"] |
+| Themes | array | Similar to `Genres` but describes with more detail the content of the show. | ["Suspense"] |
+| ProductionCountries | array | - | ["US"] |
+| ProductionCompanies | array | - | `null` |
+| CreatedAt | datatime| - | 2024-03-06 11:04:45.835747 |
 
 ### ExternalIds
 
 | Field            | Type    | Description | Example |
 | ---------------- | ------- | ----------- | ------- |
-| Provider | string | Este campo representa la información relacionada con provider. |  |
-| ID | string | Este campo representa la información relacionada con id. |  |
-| Type | string | Type defined in the external database. It may not match to the type defined in the platform. For example, a 'Movie' in a platform may be classified as an 'Episode' in an external database.|  |
-| Type | string | The content type as it is assigned by the platform. |  |
-| ReleaseType | string | Indicates the cadence of episode releases. Possible values are: All At Once - the complete season is made available at the same time. Daily - episodes are released daily. Weekly - episodes are released weekly. Weekly (Preview) - the first two episodes are released simultaneously, the rest on a weekly basis.|  |
-| Seasons | array | Este campo representa la información relacionada con seasons. | [View More In Seasons](#seasons) |
-
+| Provider | string | Este campo representa la información relacionada con provider. | eidr |
+| ID | string | Este campo representa la información relacionada con id. | 10.5240/9B99-AD58-0BD0-0DB4-2B65-1 |
+| Type | string | Type defined in the external database. It may not match to the type defined in the platform. For example, a 'Movie' in a platform may be classified as an 'Episode' in an external database.| Movie |
 
 ### Seasons
 
@@ -118,14 +121,6 @@ We provide a detailed description of the files contained in the `Content Tracker
 | ---------------- | ------- | ----------- | ------- |
 | Number | integer | Season number. |  |
 | Episodes | integer | Number of episodes in the season. |  |
-| Source | string | News article URL that is the source for the data. |  |
-| Duration | integer | The content runtime in minutes. |  |
-| IsOriginal | boolean | Indicates whether the show is original to the platform. |  |
-| Genres | array | - |  |
-| Themes | array | Similar to `Genres` but describes with more detail the content of the show. |  |
-| ProductionCountries | array | - |  |
-| ProductionCompanies | array | - |  |
-| CreatedAt | string | - | 2017-07-21 17:32:28+00:00 |
 
 # Table Visualization & Data Relationships
 We include tables to clearly visualize the relationships and key fields in each JSONL file and analyze how the various files interrelate to provide a complete view of the overall `Content Tracker & Coming Soon` product data model.
