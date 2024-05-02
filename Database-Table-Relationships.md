@@ -1,0 +1,1 @@
+![image](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/08240516-f089-4316-b2cd-0f216fbbf78e)
