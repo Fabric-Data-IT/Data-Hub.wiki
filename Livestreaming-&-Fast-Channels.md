@@ -30,7 +30,7 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 # File Description
 We provide a detailed description of the files contained in the `Sources` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](schemas-yml).
 
-## chanles
+## channels
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
 | PlatformNumberId | integer | ID for the platform. The ID refers to the platform across all available territories. | 755 |
