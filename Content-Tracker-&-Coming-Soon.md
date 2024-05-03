@@ -62,7 +62,7 @@ We provide a detailed description of the files contained in the `Content Tracker
 | TYPE_OF_PLATFORM | array | - | `null` |
 | TYPE_OF_RELEASE | string | - | `null` `All At Once` `Daily` `Week Over Week` |
 
-## RelevanNews
+## RelevantNews
 
 | Field            | Type    | Description | Example |
 | ---------------- | ------- | ----------- | ------- |
