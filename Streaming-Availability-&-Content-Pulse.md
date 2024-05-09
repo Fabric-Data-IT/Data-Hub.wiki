@@ -186,6 +186,31 @@ We provide a detailed description of the files contained in the `Contents`, `Epi
 | Match           | array   | Match rate grouped by provider (external database).                                                                                     | `Array <Dict>`         |
 | CreatedAt       | string  | Date and time of creation.                                                                                                              | 2017-07-21T17:32:28Z   |
 
+## Platforms
+| Field           | Type    | Description                                                                                                                             | Example                |
+|-----------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------|------------------------|
+| PlatformId      | integer | ID for the platform. The ID refers to the platform across all available territories.                                                    | 266                    |
+| PlatformCode    | string  | Code identifying the platform and the territory.                                                                                        | us.disneyplus          |
+| PlatformName    | string  | Official name of the platform.                                                                                                          | Disney+                |
+| PlatformCountry | string  | Country ISO 3166-1 alpha-2 code.                                                                                                        | US                     |
+| PlatformType    | string  | Possible values: ott, gaming, live-streaming, channel.                                                                                                        | ott                     |
+| OtherCodes        | array   | Codes that were previously used for the platform. | `["us.amazon"]` |
+| PlatformLaunchYear     | integer  | Launch year.                                                                                                      | 2017   |
+| CountryInfo           | object   | Standardized country information.                                                                                             | `{"Region": "Americas", "SubRegion": "Northern America", "Name": "United States of America", "Code": "US"}`         |
+| Currencies           | array   | List of currencies supported by the platform.                                                                                     | `Array <Dict>`         |
+| Services        | array   | BB services that support this platform. | `["content-pulse", "prices-plans-bundles"]` |
+| Status        | array   | Platform support status. | `Array <Dict>` |
+| IsActive        | boolean   | Indicates whether the platform is being actively surveyed. |  |
+| Owners        | array   | List of owner companies. | `Array <string>` |
+| Period        | integer   | Days between surveys. | 7 |
+| Priority        | string   | Platform priority for maintenance. | high |
+| ContentAggregator        | boolean   | Indicates whether the platform aggregates content from different sources. |  |
+| PlatformLogos        | object   | Image URLs to platform logos. |  |
+| Links        | object   | Platform URLs. |  |
+| Messages        | array   | Message log related to the survey and status support. | `Array <object>` |
+| CreatedAt       | string  | Date and time of creation.                                                                                                              | 2017-07-21T17:32:28Z   |
+| UpdatedAt       | string  | Date and time of last update.                                                                                                              | 2017-07-21T17:32:28Z   |
+
 # Table Visualization & Data Relationships
 We include tables to clearly visualize the relationships and key fields in each JSONL file and analyze how the various files interrelate to provide a complete view of the overall Streaming Availability product data model.
 
