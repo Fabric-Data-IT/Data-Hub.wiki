@@ -1,5 +1,5 @@
 This document details the schemas used to manage the data for the `Streaming Availability` product. During the delivery process, a specific S3 Bucket is generated for each client. In each of these buckets, we have three main folders that contain 
-JSONL format files. These folders are organized as follows: `Contents`, `Episodes`, and `Stats`. Additionally, within each of these main folders, there is a subfolder called `latest`, where the latest snapshot from each streaming platform surveyed and 
+JSONL format files. These folders are organized as follows: `Contents`, `Episodes`, `Stats` and `Platforms`. Additionally, within each of these main folders, there is a subfolder called `latest`, where the latest snapshot from each streaming platform surveyed and 
 contracted by the client is stored.
 
 # Document Structure
@@ -15,6 +15,7 @@ Each client receives an S3 Bucket where data is organized into specific folders 
 - `s3://bucket-client/Contents`
 - `s3://bucket-client/Episodes`
 - `s3://bucket-client/Stats`
+- `s3://bucket-client/Platforms`
 
 Each of these folders contains a `latest` subfolder, which is periodically updated with the latest available snapshot, ensuring that clients always have access to the most recent information.
 
@@ -27,7 +28,7 @@ Each of these folders contains a `latest` subfolder, which is periodically updat
 >**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/streaming-availability/ /Demo/BB-Media --recursive`
 
 # File Description
-We provide a detailed description of the files contained in the `Contents`, `Episodes`, and `Stats` folders, explaining the structure and type of data each one manages. If you want to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Streaming%20Availability%20%26%20Content%20Pulse).
+We provide a detailed description of the files contained in the `Contents`, `Episodes`, `Stats` and `Platforms` folders, explaining the structure and type of data each one manages. If you want to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Streaming%20Availability%20%26%20Content%20Pulse).
 
 ## Contents
 | Field                 | Type     | Description                                                                                                  | Example                            |
@@ -187,29 +188,51 @@ We provide a detailed description of the files contained in the `Contents`, `Epi
 | CreatedAt       | string  | Date and time of creation.                                                                                                              | 2017-07-21T17:32:28Z   |
 
 ## Platforms
-| Field           | Type    | Description                                                                                                                             | Example                |
-|-----------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-| PlatformId      | integer | ID for the platform. The ID refers to the platform across all available territories.                                                    | 266                    |
-| PlatformCode    | string  | Code identifying the platform and the territory.                                                                                        | us.disneyplus          |
-| PlatformName    | string  | Official name of the platform.                                                                                                          | Disney+                |
-| PlatformCountry | string  | Country ISO 3166-1 alpha-2 code.                                                                                                        | US                     |
-| PlatformType    | string  | Possible values: ott, gaming, live-streaming, channel.                                                                                                        | ott                     |
-| OtherCodes        | array   | Codes that were previously used for the platform. | `["us.amazon"]` |
-| PlatformLaunchYear     | integer  | Launch year.                                                                                                      | 2017   |
-| CountryInfo           | object   | Standardized country information.                                                                                             | `{"Region": "Americas", "SubRegion": "Northern America", "Name": "United States of America", "Code": "US"}`         |
-| Currencies           | array   | List of currencies supported by the platform.                                                                                     | `Array <Dict>`         |
-| Services        | array   | BB services that support this platform. | `["content-pulse", "prices-plans-bundles"]` |
-| Status        | array   | Platform support status. | `Array <Dict>` |
-| IsActive        | boolean   | Indicates whether the platform is being actively surveyed. |  |
-| Owners        | array   | List of owner companies. | `Array <string>` |
-| Period        | integer   | Days between surveys. | 7 |
-| Priority        | string   | Platform priority for maintenance. | high |
-| ContentAggregator        | boolean   | Indicates whether the platform aggregates content from different sources. |  |
-| PlatformLogos        | object   | Image URLs to platform logos. |  |
-| Links        | object   | Platform URLs. |  |
-| Messages        | array   | Message log related to the survey and status support. | `Array <object>` |
-| CreatedAt       | string  | Date and time of creation.                                                                                                              | 2017-07-21T17:32:28Z   |
-| UpdatedAt       | string  | Date and time of last update.                                                                                                              | 2017-07-21T17:32:28Z   |
+
+| Field             | Type     | Description                                                  | Example                     |
+|-------------------|----------|--------------------------------------------------------------|-----------------------------|
+| PlatformId        | integer  | ID for the platform. The ID refers to the platform across all available territories. | 266 |
+| PlatformCode      | string   | Code identifying the platform and the territory.             | us.disneyplus |
+| OtherCodes        | array    | Codes that were previously used for the platform.            | `["us.amazon"]` |
+| PlatformCountry   | string   | Country ISO 3166-1 alpha-2 code.                             | US |
+| PlatformName      | string   | Official name of the platform.                               | Disney+ |
+| PlatformLaunchYear| integer  | Launch year.                                                 | 2017 |
+| CountryInfo       | object   | Standardized country information.                            | [View More In CountryInfo](#countryinfo) |
+| Currencies        | array    | List of currencies supported by the platform.                | [View More In Currencies](#currencies) |
+| CreatedAt         | string   | Date and time of creation.                                   | 2017-07-21T17:32:28Z        |
+| UpdatedAt         | string   | Date and time of last update.                                | 2017-07-21T17:32:28Z        |
+| IsActive          | boolean  | Indicates whether the platform is being actively surveyed.   | `false` `true` |
+| Owners            | array    | List of owner companies.                                     | `["The Walt Disney Company"]` |
+| Period            | integer  | Days between surveys.                                        | 7                           |
+| ContentAggregator | boolean  | Indicates whether the platform aggregates content from different sources. | `false` `true` |
+| PlatformLogo      | string   | Image URL to platform logo.                                  | <img src="https://dlv.nyc3.cdn.digitaloceanspaces.com/dlv/logos/disney-plus.png" height=100/> |
+| Links             | object   |  Platform URLs.                                              | [View More In Links](#links) |
+
+### CountryInfo
+
+| Field     | Type   | Description                                  | Example |
+|-----------|--------|----------------------------------------------|---------|
+| Region    | string |                                              | Americas |
+| SubRegion | string |                                              | Northern America |
+| Name      | string |                                              | United States of America |
+| Code      | string | Country Code ISO 3166-1 alpha-2 code.        | US |
+
+### Currencies
+
+| Field           | Type   | Description | Example |
+|-----------------|--------|-------------|---------|
+| Name            | string |             | United States dollar |
+| Code            | string |             | USD |
+| Symbol          | string |             | $ |
+
+### Links
+
+| Field      | Type   | Description | Example |
+|------------|--------|-------------|---------|
+| iOS        | string |             | `https://apps.apple.com/us/app/disney/id1446075923` |
+| PlayStore  | string |             | `https://play.google.com/store/apps/details?id=com.disney.disneyplus&hl=es_US&gl=US` |
+| Web        | string |             | `https://www.disneyplus.com/es-us` |
+
 
 # Table Visualization & Data Relationships
 We include tables to clearly visualize the relationships and key fields in each JSONL file and analyze how the various files interrelate to provide a complete view of the overall Streaming Availability product data model.
