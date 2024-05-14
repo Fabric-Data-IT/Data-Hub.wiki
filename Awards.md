@@ -21,7 +21,7 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 >**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/awards/ /Demo/BB-Media --recursive`
 
 # File Description
-We provide a detailed description of the files contained in the `Awards` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](schemas-yml).
+We provide a detailed description of the files contained in the `Awards` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Awards).
 
 ## Awards
 Field           | Type    | Description                                                    | Example 
