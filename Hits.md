@@ -21,7 +21,9 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 >**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/hits/ /Demo/BB-Media --recursive`
 
 # File Description
-We provide a detailed description of the files contained in the `Hits` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](schemas-yml).
+We provide a detailed description of the files contained in the `Hits` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Hits).
+
+## Hits
 
 | Field          | Type     | Description                                                                               | Example                   |
 | -------------- | -------- | ----------------------------------------------------------------------------------------- | ------------------------- |
@@ -46,3 +48,11 @@ We provide a detailed description of the files contained in the `Hits` folder, e
 | HitsCategory   | string   | Category assigned to a title according to its Hits score                                  | Unicorn                   |
 | TrendScore     | numeric  | Relative score based on the difference between the moving averages of the last week and the previous 2 weeks, divided by the latter moving average | 1.888 |
 | TrendCategory  | string   | Category assigned to a title according to its 'trend_score' score                         | Average Trend             |
+
+### Scores
+
+| Field | Type | Description | Example |
+| --- | --- | --- | --- |
+| Score | numeric | No description provided. |  |
+| Source | string | Raw scores have no limits, others are standarized between 0-100. All scores are calculated in specific week. Piracy: The number of views and downloads of title offered on pirate websites Twitter: The number of published tweets (of public profiles with the users' location to determine the country) that include hashtags with the title of the content Imdb: The number of votes registered on IMDB Cdb: The number of views from collaborative databases (some websites are filmaffinity, letterboxd, sensacine) Youtube: The number of weekly views of the first 10 videos related to the title Hits: The weighted average of the different sources previously mentioned (20% Piracy + 15% Twitter + 10% Search Engine + 25% Collaborative DB Votes + 20% Collaborative DB Popularity + 10% Youtube)
+ |  |
