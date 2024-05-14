@@ -23,7 +23,7 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 >**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/audiovisual-identifier-and-metadata/ /Demo/BB-Media --recursive`
 
 # File Description
-We provide a detailed description of the files contained in the `Sources` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](schemas-yml).
+We provide a detailed description of the files contained in the `Sources` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Audiovisual%20Identifiers%20%26%20Metadata).
 
 ## BBIDs
 | Field        | Type   | Description                                                               | Example                          |
