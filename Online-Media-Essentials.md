@@ -1,6 +1,6 @@
-# Access to Insights Dashboards
-
 Currently, we do not have the data available in S3, but we have exceptional dashboards that offer valuable insights. We are actively working to provide the data in S3 in the near future.
+
+[Access to Insights Dashboards](mailto:hello@bb-media.com)
 
 ## Features
 
@@ -102,8 +102,6 @@ Currently, we do not have the data available in S3, but we have exceptional dash
 ## Request a Demo
 
 If you wish to access these dashboards and explore the insights we offer, please send an email requesting a demo to our team.
-
-**Contact Email:** [hello@bb-media.com](mailto:hello@bb-media.com)
 
 We are delighted to help you discover the value our dashboards can bring to your analysis.
 
