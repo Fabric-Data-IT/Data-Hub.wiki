@@ -38,26 +38,50 @@ We provide a detailed description of the files contained in the `PPB` folder, ex
 | vpn            | string   | VPN used to collect the data                 |            |
 
 ## Plans_and_Prices
-| Field                            | Type     | Description                                                                                       | Example       |
-|----------------------------------|----------|---------------------------------------------------------------------------------------------------|---------------|
-| platform_code                    | string   | Country ISO Code + platform name                                                                  |               |
-| country_iso_code                 | string   | Country ISO Code                                                                                  | AR            |
-| date                             | string   | Date on which the plan is being surveyed                                                          | 2020-01-24    |
-| time                             | string   | Timezone offset in HH:MM format                                                                   | 17:00         |
-| plan_id                          | string   | Platform Code + Plan Name                                                                         |               |
-| plan_type                        | string   | Plan categorization (Basic/Additional/Free/Transactional)                                         |               |
-| tier_type                        | string/float | Plan's tier type according to its plan type                                                   |               |
-| revenue_model                    | string   | Revenue Model                                                                                     |               |
-| plan_name                        | string   | Name of the plan being surveyed, as advertised                                                    |               |
-| plan_screenshot_link             | string   | Link to plan screenshot                                                                           |               |
-| svod_duration                    | string   | For subscriptions only, time duration of subscription                                             |               |
-| tvod_content_type                | array    | Type of transactional content available to rent/purchase. (Movie, Serie, Season, Episode)         |               |
-| live_channels_amount             | float    | Number of live channels                                                                           |               |
-| currency                         | string   | Currency in which price is charged to local customer                                              | ARS           |
-| price                            | float    | Current price                                                                                     |               |
-| price_in_usd                     | number   | Current price in USD                                                                              |               |
-| price_first_date                 | string   | Date price first seen/ scraped / recorded                                                         | 2020-01-24    |
-| price_change_date
+| Field                            | Type            | Description                                                                                       | Example       |
+|----------------------------------|-----------------|---------------------------------------------------------------------------------------------------|---------------|
+| platform_code                    | string          | Country ISO Code + platform name                                                                  |               |
+| country_iso_code                 | string          | Country ISO Code                                                                                  | AR            |
+| date                             | string          | Date on which the plan is being surveyed                                                          | 2020-01-24    |
+| time                             | string          | Timezone offset in HH:MM format                                                                   | 17:00         |
+| plan_id                          | string          | Platform Code + Plan Name                                                                         |               |
+| plan_type                        | string          | Plan categorization (Basic/Additional/Free/Transactional)                                         |               |
+| tier_type                        | string/float    | Plan's tier type according to its plan type                                                       |               |
+| revenue_model                    | string          | Revenue Model                                                                                     |               |
+| plan_name                        | string          | Name of the plan being surveyed, as advertised                                                    |               |
+| plan_screenshot_link             | string          | Link to plan screenshot                                                                           |               |
+| svod_duration                    | string          | For subscriptions only, time duration of subscription                                             |               |
+| tvod_content_type                | array           | Type of transactional content available to rent/purchase. (Movie, Serie, Season, Episode)         |               |
+| live_channels_amount             | float           | Number of live channels                                                                           |               |
+| currency                         | string          | Currency in which price is charged to local customer                                              | ARS           |
+| price                            | float           | Current price                                                                                     |               |
+| price_in_usd                     | number          | Current price in USD                                                                              |               |
+| price_first_date                 | string          | Date price first seen/ scraped / recorded                                                         | 2020-01-24    |
+| price_change_date                | string          | Date of most recent price change (if date is known)                                               | 2020-01-24    |
+| has_commercials                  | boolean         | Does this product include any commercials? YES/NO                                                 |               |
+| has_downloads                    | boolean         | Allows downloading of content for later viewing? YES/NO                                           |               |
+| max_resolution                   | string          | Maximum streaming resolution. SD/HD/UHD/Full HD/4K                                                |               |
+| max_profiles                     | float           | Maximum number of profiles per account (if stated)                                                |               |
+| max_devices                      | float           | Maximum number of registered devices (if stated)                                                  |               |
+| max_streams                      | float           | Maximum number of simultaneous streams (if stated)                                                |               |
+| max_downloads                    | float           | Maximum number of simultaneous/stored downloads (if stated)                                       |               |
+| smart_tv_compatibility           | boolean         | Available to stream on smart TV. YES/NO                                                           |               |
+| external_tv_device_compatibility | boolean         | Available to stream on any external TV device. YES/NO                                             |               |
+| browser_compatibility            | boolean         | Available on browsers (laptops and desktops, possibly others).YES/NO                              |               |
+| tablet_compatibility             | boolean         | Available on tablet devices/apps. YES/NO                                                          |               |
+| mobile_compatibility             | boolean         | Available on mobile devices/apps. YES/NO                                                          |               |
+| devices_screenshot_link          | string          | Link to devices screenshot                                                                        |               |
+| plan_status                      | string          | Active/Inactive/New                                                                               |               |
+| price_url                        | string          | Complete url where price information was obtained.                                                |               |
+| plan_url                         | string          | Complete url where plan features are obtained (if different from source of price).                |               |
+| devices_url                      | string          | Complete url where devices information was obtained                                               |               |
+| live_channels_url                | string          | Complete url where live channels information was obtained.                                        |               |
+| week_number                      | float           | N° of deliverable week to which the data belongs                                                  |               |
+| type_of_change                   | string          | Type of data change made in the row. Modified/Deleted                                             |               |
+| inactive_plan_date               | string          | Date of invalid plan (if date is known)                                                           | 2020-01-24    |
+| entry_barrier                    | string          | Is the entry barrier we have to access a platform                                                 |               |
+| entry_barrier_details            | string          | Is the entity to which I must subscribe/be a customer, etc.                                       |               |
+
 
 ## Offers
 | Field                 | Type     | Description                                                                                       | Example       |
@@ -111,8 +135,7 @@ We provide a detailed description of the files contained in the `PPB` folder, ex
 
 
 # Table Visualization & Data Relationships
-We include tables to clearly visualize the relationships and key fields in each JSONL file and analyze how the various files interrelate to provide a complete view of the overall Streaming Availability product data model.
+We include tables to clearly visualize the relationships and key fields in each JSONL file and analyze how the various files interrelate to provide a complete view of the overall Prices, Plans & Bundles product data model.
 
-![Streaming Availability](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/61f4a7cd-8945-46f1-b5da-eac025fda4ee)
-
+![PPB](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/85a1dbba-bc5a-451e-815e-2dd5b473ae83)
 
