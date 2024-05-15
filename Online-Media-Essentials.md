@@ -14,7 +14,7 @@ Currently, we do not have the data available in S3, but we have exceptional dash
 
 ## Updates & Coverage
 
-**Countries**
+### Countries
 
 - ![Canada](https://flagcdn.com/16x12/ca.png) UCAN - Canada
 - ![United States](https://flagcdn.com/16x12/us.png) UCAN - United States
@@ -46,7 +46,7 @@ Currently, we do not have the data available in S3, but we have exceptional dash
 - ![Peru](https://flagcdn.com/16x12/pe.png) LATAM - Peru
 - ![Uruguay](https://flagcdn.com/16x12/uy.png) LATAM - Uruguay
 
-**Update Schedule**
+### Update Schedule
 
 **UCAN-EMEA-APAC**
 
