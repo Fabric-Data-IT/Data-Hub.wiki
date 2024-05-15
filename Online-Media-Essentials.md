@@ -60,7 +60,7 @@ Currently, we do not have the data available in S3, but we have exceptional dash
 
 ## Variables and Details
 
-| **Variable**                     | **Details**                                                                 |
+| **Field**                        | **Description**                                                             |
 |----------------------------------|-----------------------------------------------------------------------------|
 | Fixed Broadband penetration      | Total household penetration for the service                                 |
 | ISPs Market Share                | Share among top service providers                                           |
