@@ -1,6 +1,6 @@
 Currently, we do not have the data available in S3, but we have exceptional dashboards that offer valuable insights. We are actively working to provide the data in S3 in the near future.
 
-[Access to Insights Dashboards](mailto:hello@bb-media.com)
+If you wish to access these dashboards and explore the insights we offer, please send an [email](mailto:hello@bb-media.com) requesting a demo to our team.We are delighted to help you discover the value our dashboards can bring to your analysis.
 
 ## Features
 
@@ -98,12 +98,6 @@ Currently, we do not have the data available in S3, but we have exceptional dash
 | Pay TV Unsubscription            | Reasons for unsubscribing to Pay TV service                                 |
 | Genders                          | Demographic filter available                                                |
 | Age Ranges                       | Demographic filter available in ranges                                      |
-
-## Request a Demo
-
-If you wish to access these dashboards and explore the insights we offer, please send an email requesting a demo to our team.
-
-We are delighted to help you discover the value our dashboards can bring to your analysis.
 
 ---
 
