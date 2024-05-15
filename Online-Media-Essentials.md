@@ -60,7 +60,7 @@ If you wish to access these dashboards and explore the insights we offer, please
 
 ## Variables and Details
 
-| **Field**                        | **Description**                                                             |
+| **Variable**                        | **Details**                                                             |
 |----------------------------------|-----------------------------------------------------------------------------|
 | Fixed Broadband penetration      | Total household penetration for the service                                 |
 | ISPs Market Share                | Share among top service providers                                           |
