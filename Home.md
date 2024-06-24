@@ -23,7 +23,11 @@ We are focused. We are experts. We innovate. We act fast. We are thorough. We de
 
 # BB Media coverage
 
-![image](https://github.com/BB-Media-IT/ClientScriptHub/assets/4085605/8c82551a-5f0c-4fd0-b730-1efb86fd0ed5)
+## SUPPLY
+![Supply](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/8f231193-0fed-4aba-ad20-7cc40e698891)
+
+## DEMAND
+![Demand](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/6c863b95-e5fc-4c28-874d-c4e3cb224b67)
 
 # Data Hub
 Welcome to your go-to resource for media insights and data analytics, housed securely in our S3 Data Lake! Our Data Hub serves as a central repository for comprehensive data and in-depth analysis across a spectrum of streaming services and media content. Whether you're diving into market trends, scouting for content availability, or exploring strategic media insights, our Data Hub provides a suite of projects tailored to meet a diverse range of needs within the media landscape.
