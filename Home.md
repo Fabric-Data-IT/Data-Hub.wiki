@@ -24,13 +24,15 @@ We are focused. We are experts. We innovate. We act fast. We are thorough. We de
 # BB Media coverage
 
 <p align="center">
-<h3>SUPPLY</h3>
+<h3 align="center">SUPPLY</h3>
 </p>
+
 ![Supply](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/8f231193-0fed-4aba-ad20-7cc40e698891)
 
 <p align="center">
-<h3>DEMAND</h3>
+<h3 align="center">DEMAND</h3>
 </p>
+
 ![Demand](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/6c863b95-e5fc-4c28-874d-c4e3cb224b67)
 
 # Data Hub
