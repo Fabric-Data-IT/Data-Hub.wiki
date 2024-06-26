@@ -154,6 +154,8 @@ We are moving forward in our live sporting events project. We are currently adap
 |-------|------|-------------|---------|
 | `@type` | String | Type of the entity | Organization |
 | `name` | String | Name of the Organizer | MLB |
+| `year` | Integer | Year of the Competition | 2024 |
+| `description` | String | Description of the Competion | 2024 World Series |
 | `logo` | String | Logo of the Organizer | <img src="https://dlv.nyc3.cdn.digitaloceanspaces.com/sports/events/bb_logo_mlb.png" height=80>
 
 ### Nested within `awayTeam` and `homeTeam`
