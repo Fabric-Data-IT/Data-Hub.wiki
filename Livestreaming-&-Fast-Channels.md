@@ -1,5 +1,5 @@
 This document details the schemas used to manage the data for the `Livestreaming & Fast Channels` product. During the delivery process, a specific S3 Bucket is generated for each client. In each of these buckets, we have three main folders that contain 
-JSONL format files. These folders are organized as follows: `channels`, `contents`, `schedule` and `sports`. Additionally, within each of these main folders, there is a subfolder called `latest`, where the latest snapshot from each streaming platform surveyed and 
+JSONL format files. These folders are organized as follows: `channels`, `contents`, `schedule`, `events` and `sports`. Additionally, within each of these main folders, there is a subfolder called `latest`, where the latest snapshot from each streaming platform surveyed and 
 contracted by the client is stored.
 
 # Document Structure
@@ -15,6 +15,7 @@ Each client receives an S3 Bucket where data is organized into specific folders 
 - `s3://bucket-client/LiveStreaming/channels`
 - `s3://bucket-client/LiveStreaming/contents`
 - `s3://bucket-client/LiveStreaming/schedule`
+- `s3://bucket-client/LiveStreaming/events`
 - `s3://bucket-client/LiveStreaming/sports`
 
 This folder contains a `latest` subfolder, which is periodically updated with the latest available snapshot, ensuring that customers always have access to the latest information.
@@ -58,6 +59,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Packages | array | Channel revenue model. | [View More In Packages](#packages) |
 | GMT | integer | GMT timezone offset. | -4 |
 | IsActive | boolean | Indicates whether the channel was found active during the scraping. | `false` `true` |
+| Order | integer | Which order the channel had in the webpage's grid in relation to the other channels. | 10 |
 
 ### Images
 | Field | Type | Description | Example |
@@ -120,6 +122,32 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Duration | integer | Duration of the content in minutes. | 60 |
 | Seconds | integer | Duration of the content in seconds. | 3600 |
 | GMT | integer | GMT timezone offset. | -4 |
+
+## events
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| PlatformNumberId | integer | ID for the platform. The ID refers to the platform across all available territories. | 736 |
+| PlatformCountry | string | Country ISO 3166-1 alpha-2 code. | US |
+| PlatformCode | string | Code identifying the platform and the territory. | us.peacock |
+| CreatedAt | string | Date when the data was scraped. | 2024-04-13 |
+| Timestamp | date | Timestamp when the scraping started. | 2024-04-13T08:18:00.484000 |
+| Id | string | Unique identifier for the payload event. | 841bed64-28a5-3634-be8a-fd30ec77b6ec|
+| Title | string | Title of the Event | Countdown to LA28 |
+| Type | string | Type of the event payload. Can be `sport`, `concert`, `program` or `unknown`. | sport |
+| Deeplink | string | Deeplink for the event. | https://www.peacocktv.com/watch/asset/sports/la-2028-handover/8400ffd1-a569-3737-86a6-acccd061b32f |
+| Broadcast | string | MRL link if found. | https://example.com/live/index.m3u8 |
+| Synopsis | string | Synopsis of the event. | NBC's coverage of the Autodesk Countdown to LA28 Presented by... |
+| Image | array | Images associated with the content. | <img src="https://imageservice.disco.peacocktv.com/pcms/827150c0-34c1-11ef-bdf9-13d53a7912bc/LAND_16_9?proposition=NBCUOTT&language=eng&versionId=70138610-f110-5177-a441-1ff3a276d1bc&territory=US" height=200> |
+| Season | string | Name of the season in which the event takes place. | UEFA Euro 2024 |
+| Genre | string | Genre associated with the event. | ["Ceremony"] |
+| Language | array | List of languages in which the event can be played. | ["English", "Spanish"]
+| Crew | array | List of the people and its roles associated with the event. | [{"Role":"Singer", "Name":"James Hetfield"},{"Role":"Drummer", "Name":"Lars Ulrich"}]
+| Date | date | Start time of the payload event. | 2024-08-08T20:00:00 |
+| Duration | integer | Duration of the event in minutes. | 120 |
+| Venue | string | Venue in which the event will take place. | Estádio do Maracanã |
+| Location | string | Country or city in which the event will take place. | Texas |
+| GMT | integer | GMT timezone offset. | -4 |
+| Packages | array | Revenue models assiciated with the event. | [View More In Packages](#packages) |
 
 ## sports
 We are moving forward in our live sporting events project. We are currently adapting our schemas to align with [schema.org](https://schema.org) standards, ensuring easy integration for clients. Focusing on major sports and leagues, we plan to release the initial version of the schema in `May 2024`. We will make every effort to ensure that this version will also include additional data, such as lineups and detailed information about teams and players.
