@@ -111,6 +111,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | ChannelTitle | string | Title of the channel. | CBS News Los Angeles |
 | ContentId | string | Unique identifier for the content associated with the payload. | 63b67c9bbc65210013550c75 |
 | ContentTitle | string | Title of Content | KCAL News 5pm |
+| ContentMetadata | bool | This Content payload exists in the contents collection if it has more metadata than just ContentId and ContentTitle. | `false` `true` |
 | Type | string | Type of the payload. placeholder: No schedule data available. | schedule |
 | Subtitles | array | Subtitles available for the content. | ["English","Spanish"] |
 | Dubbed | array | Spoken languages available for the content. | ["English","Spanish"] |
