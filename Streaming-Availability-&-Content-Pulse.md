@@ -72,6 +72,7 @@ We provide a detailed description of the files contained in the `Contents`, `Epi
 | Dubbed                | array    | List of available dub languages as ISO 639-2 codes.                                                          | ["en","es","pt"]                   |
 | PopularityRankingBy   | array    | List of platform rankings and corresponding rank for the content.                                            | [view in PopularityRankingBy](#popularityrankingby)|
 | UserData              | array    | List of attributes and values related to platform users, such as likes.                                      | [view in UserData](#userdata)      |
+| NewEntry | boolean | Indicates whether the content is new in this platform and region. | `true` `false` |
 
 ## Episodes
 | Field             | Type    | Description                                                                                                                                                             | Example                             |
