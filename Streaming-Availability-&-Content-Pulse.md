@@ -31,8 +31,8 @@ Each of these folders contains a `latest` subfolder, which is periodically updat
 We provide a detailed description of the files contained in the `Contents`, `Episodes`, `Stats` and `Platforms` folders, explaining the structure and type of data each one manages. If you want to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Streaming%20Availability%20%26%20Content%20Pulse).
 
 ## Contents
-| Field                 | Type     | Description                                                                                                  | Example                            |
-|-----------------------|----------|--------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Field                 | Type     | Description                                                                                                  | Example                            | |
+|-----------------------|----------|--------------------------------------------------------------------------------------------------------------|------------------------------------|----|
 | PlatformId            | integer  | ID for the platform.                                                                                         | 266                                |
 | PlatformCode          | string   | Code identifying the platform and the territory.                                                             | us.disneyplus                      |
 | PlatformName          | string   | Official name of the platform.                                                                               | Disney+                            |
@@ -72,7 +72,7 @@ We provide a detailed description of the files contained in the `Contents`, `Epi
 | Dubbed                | array    | List of available dub languages as ISO 639-2 codes.                                                          | ["en","es","pt"]                   |
 | PopularityRankingBy   | array    | List of platform rankings and corresponding rank for the content.                                            | [view in PopularityRankingBy](#popularityrankingby)|
 | UserData              | array    | List of attributes and values related to platform users, such as likes.                                      | [view in UserData](#userdata)      |
-| NewEntry | boolean | Indicates whether the content is new in this platform and region. | `true` `false` |
+| NewEntry | boolean | Indicates whether the content is new in this platform and region. | `true` `false` | `New` |
 
 ## Episodes
 | Field             | Type    | Description                                                                                                                                                             | Example                             |
