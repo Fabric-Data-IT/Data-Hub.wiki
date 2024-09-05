@@ -7,6 +7,7 @@ This document is organized into the following sections:
 
 - [**File Description**](#file-description)
 - [**Table Visualization & Data Relationships**](#table-visualization--data-relationships)
+- [**Description of the parquet file fields**](#description-of-the-parquet-file-fields)
 
 ## Details of the S3 Buckets
 Each client receives an S3 Bucket where data is organized into specific folders to ensure efficient management and quick access. The folder names reflect the types of data they contain, facilitating the identification and specific processing of each data set:
@@ -240,3 +241,53 @@ We include tables to clearly visualize the relationships and key fields in each 
 
 ![Streaming Availability](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/61f4a7cd-8945-46f1-b5da-eac025fda4ee)
 
+
+# Description of the parquet file fields
+
+_If you would like to receive these files, please contact us._
+
+| Field                     | Type   | Description                            | Example                       |
+|---------------------------|--------|----------------------------------------|-------------------------------|
+| BB UID                    | string | Hash identifying the movie or series universally. | a646fad6731af909f1a7d4309c2cd069 |
+| Platform Content ID       | string | Identifier of the movie or series used in the platform itself. | 498649d2-a45d-4d77-910c-f5fe1e837a90 |
+| BB Hash Unique            | string | Hash identifying the movie or series in a specific platform and territory. | ed3f48fd23236363df52e65b32c82e00 |
+| Platform Name             | string | Official name of the platform. | Disney+ |
+| Platform Country          | string | Country ISO 3166-1 alpha-2 code. | US |
+| Package                   | string | Business models available for the movie or series. | Subscription VOD |
+| Platform Title            | string | The title as it is found in the platform. | Ant-Man and the Wasp: Quantumania  |
+| Type                      | string | The content type as it is assigned by the platform. | Movie, Tv Show |
+| Deeplink                  | string | URLs pointing to the movie or series in the platform. | https://www.disneyplus.com/movies/ant-man-and-the-wasp-quantumania/7OLRMMgd1vkx |
+| Seasons                   | integer| Number of seasons                      | `4`                           |
+| Episodes                  | integer| Total number of episodes               | `34`                          |
+| Season Numbers            | string | List of season numbers                 | `1, 2, 3, 4`                  |
+| Is Original               | boolean| Whether the content is original to the platform. | `true` `false` `null` |
+| Is Exclusive              | boolean| Whether the content is exclusive to the platform.| `true` `false` `null` |
+| Platform Year             | integer| The release year as it is listed by the platform. | 2023 |
+| Platform Duration         | integer | Runtime in minutes. | 127 |
+| Platform Rating           | string  | Age rating information as found in the platform. | PG-13 |
+| Platform Provider         | string | Producer companies, if indicated by the platform. | `null`|
+| Platform Genres           | string | Genres in English, parsed from the genres provided by the platform. | `Science Fiction, Action-Adventure` |
+| Platform Cast             | string | List of names from the cast, as provided by the platform. | `Paul Rudd, Evangeline Lilly, Michael Douglas, Michelle Pfeiffer, Kathryn Newton, Jonathan Majors` |
+| Platform Directors        | string | In the case of series, it may contain the series creators or episode directors. | `Peyton Reed` |
+| Channel                   | string | Especial subscription including this content,  such as an Amazon channel (optional). | `Max` |
+| BB Title                  | string | Field Title Standardized by BB Media | Ant-Man and the Wasp: Quantumania            |
+| BB Original Title         | string | Field Original Title Standardized by BB Media | Ant-Man and the Wasp: Quantumania            |
+| BB Year                   | intweger | Field Year Standardized by BB Media | 2023 |
+| BB Duration               | string | Field Duration Standardized by BB Media | 125 |
+| BB Age                    | string | Field Age Standardized by BB Media  | 1-3 years |
+| BB Primary Genre          | string | Field Primary Genre Standardized by BB Media | `Adventure`                       |
+| BB Genres                 | string | Field Genres Standardized by BB Media | `Action, Adventure, Science Fiction, Comedy` |
+| BB Scripted               | string | Field Scripted Standardized by BB Media | `Scripted` `Unscripted` |
+| BB Primary Country        | string | Field Primary Country Standardized by BB Media  | `US`                         |
+| BB Countries              | string | Field Countries Standardized by BB Media | `US, AU, CA`  |
+| BB Primary Company        | string | Field Primary Company Standardized by BB Media | `Marvel Studios`       |
+| BB Production Companies   | string | Field Production Companies Standardized by BB Media  | `Kevin Feige Productions, Marvel Studios` |
+| BB Cast                   | string | Field Cast Standardized by BB Media  | `Corey Stoll, Evangeline Lilly, Jonathan Majors, ...` |
+| BB Directors              | string | Field Directors Standardized by BB Media  | `Peyton Reed`     |
+| BB Languages              | string | Field Languages Standardized by BB Media | `en`            |
+| BB Keywords               | string | Field Keywords Standardized by BB Media  | `ant man character, superhero, ant, marvel cinematic universe, shrinking`        |
+| BB Votes                  | integer | Votes | 227710                       |
+| BB Score                  | float  | Score | 6.1                          |
+| TMDB ID                   | string | TMDB ID                                | `640146`                        |
+| TVDB ID                   | string | TVDB ID                                | `132202`                      |
+| IMDb ID                   | string | IMDb ID                                | `tt10954600`                   |
