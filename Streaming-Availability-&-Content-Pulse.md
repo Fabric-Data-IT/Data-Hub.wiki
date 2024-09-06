@@ -74,6 +74,7 @@ We provide a detailed description of the files contained in the `Contents`, `Epi
 | PopularityRankingBy   | array    | List of platform rankings and corresponding rank for the content.                                            | [view in PopularityRankingBy](#popularityrankingby)|
 | UserData              | array    | List of attributes and values related to platform users, such as likes.                                      | [view in UserData](#userdata)      |
 | NewEntry | boolean | Indicates whether the content is new in this platform and region. | `true` `false` | `New` |
+| FirstDetection             | string   | Indicates the time the content was detected for the first time in the platform.                                                   | 2024-04-18T00:00:00Z               |
 
 ## Episodes
 | Field             | Type    | Description                                                                                                                                                             | Example                             |
