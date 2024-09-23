@@ -210,6 +210,7 @@ We provide a detailed description of the files contained in the `Contents`, `Epi
 | ContentAggregator | boolean  | Indicates whether the platform aggregates content from different sources. | `false` `true` |
 | PlatformLogo      | string   | Image URL to platform logo.                                  | <img src="https://dlv.nyc3.cdn.digitaloceanspaces.com/dlv/logos/disney-plus.png" height=100/> |
 | Links             | object   |  Platform URLs.                                              | [View More In Links](#links) |
+| AndroidPackage         | string   |  Android app ID.                                              | com.netflix.mediaclient |
 
 ### CountryInfo
 
