@@ -43,7 +43,6 @@ Here's what you can find in our S3 and Dashboards:
 - [Audiovisual Identifiers & Metadata](#audiovisual-identifiers--metadata)
 - [Awards](#awards)
 - [Content Tracker & Coming Soon](#content-tracker--coming-soon)
-- [Distributor](#distributors)
 - [Hits](#hits)
 - [Livestreaming & Fast Channels](#livestreaming--fast-channels)
 - [Online Media Essentials](#online-media-essentials)
@@ -101,13 +100,6 @@ Stay ahead of the curve with our Content Tracker & Coming Soon service, meticulo
 ### Updates & Coverage
 - Weekly updates to keep you informed about the latest developments
 - Wide-ranging insights into upcoming content across various platforms
-
-***
-
-## Distributors
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Distributors).
-
-Discover what titles are being distributed by the leading Distributors and production companies.
 
 ***
 
