@@ -251,6 +251,7 @@ _If you would like to receive these files, please contact us._
 | Field                     | Type   | Description                            | Example                       |
 |---------------------------|--------|----------------------------------------|-------------------------------|
 | BB UID                    | string | Hash identifying the movie or series universally. | a646fad6731af909f1a7d4309c2cd069 |
+| SQL Unique                | string | Hash identifying the movie or series by packages. | a646fad6731af909f1a7d4309c2cd069 |
 | Platform Content ID       | string | Identifier of the movie or series used in the platform itself. | 498649d2-a45d-4d77-910c-f5fe1e837a90 |
 | BB Hash Unique            | string | Hash identifying the movie or series in a specific platform and territory. | ed3f48fd23236363df52e65b32c82e00 |
 | Platform Name             | string | Official name of the platform. | Disney+ |
