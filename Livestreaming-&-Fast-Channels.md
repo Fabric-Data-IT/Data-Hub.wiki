@@ -50,6 +50,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Subtitles | array | Subtitles available. | ["English","Spanish"] |
 | Dubbed | array | Spoken languages available. | ["English","Spanish"] |
 | FullDay | boolean | Channel has no schedule defined but has 24 hours transmission. | `false` `true` |
+| OnlyEvents | boolean | Channel has no schedule defined but has events related to it. | `false` `true` |
 | IsOriginal | boolean | Platform original content. | `false` `true` |
 | IsAdult | boolean | Adult content or with age restriction. | `false` `true` |
 | IsKids | boolean | Kids content. | `false` `true` |
@@ -132,7 +133,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | PlatformCode | string | Code identifying the platform and the territory. | us.peacock |
 | CreatedAt | string | Date when the data was scraped. | 2024-04-13 |
 | Timestamp | date | Timestamp when the scraping started. | 2024-04-13T08:18:00.484000 |
-| Id | string | Unique identifier for the payload event. | 841bed64-28a5-3634-be8a-fd30ec77b6ec|
+| Id | string | Unique identifier for the payload event. | 841bed64-28a5-3634-be8a-fd30ec77b6ec |
 | Title | string | Title of the Event | Countdown to LA28 |
 | Type | string | Type of the event payload. Can be `sport`, `concert`, `program` or `unknown`. | sport |
 | Deeplink | string | Deeplink for the event. | https://www.peacocktv.com/watch/asset/sports/la-2028-handover/8400ffd1-a569-3737-86a6-acccd061b32f |
@@ -140,6 +141,8 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Synopsis | string | Synopsis of the event. | NBC's coverage of the Autodesk Countdown to LA28 Presented by... |
 | Image | array | Images associated with the content. | <img src="https://imageservice.disco.peacocktv.com/pcms/827150c0-34c1-11ef-bdf9-13d53a7912bc/LAND_16_9?proposition=NBCUOTT&language=eng&versionId=70138610-f110-5177-a441-1ff3a276d1bc&territory=US" height=200> |
 | Season | string | Name of the season in which the event takes place. | UEFA Euro 2024 |
+| ParentId | string | Id of the channel or other event which parents this event. | 65d64e571b00b5e58fb6bdbf |
+| ParentTitle | string | Name of the channel or other event which parents this event. | WWE Raw |
 | Genre | string | Genre associated with the event. | ["Ceremony"] |
 | Language | array | List of languages in which the event can be played. | ["English", "Spanish"]
 | Crew | array | List of the people and its roles associated with the event. | [{"Role":"Singer", "Name":"James Hetfield"},{"Role":"Drummer", "Name":"Lars Ulrich"}]
