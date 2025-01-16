@@ -39,6 +39,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 |------------|--------|---------------------------------------------------------------|------------------------------------|
 | UID        | string | The ID created by BB which identifies a group of external IDs.| f6343770f9212ebc396d74d21354ad33   |
 | Provider   | string | Identifies the source of the ID.                              | eidr                               |
+| ProviderType | string | Source type.                                                | `Data Base` `Social Network` `Provider` |
 | ID         | string | The ID from the external provider.                            | 10.5240/8805-D5B9-3435-1B99-E538-L |
 | Type       | string | The type assigned by the external provider.                   | Movie                              |
 | CreatedAt  | string | The time when the ID was inserted in our database.            | 2023-04-10T20:39:33Z               |
@@ -163,3 +164,24 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Votes     | integer | Amount of votes in the external provider.              | 492415                   |
 | Score     | number  | Average score in the external provider.                | 6.4                      |
 | CreatedAt | string  | Indicates when the record was created in our database. | 2024-04-21T00:00:00Z     |
+
+## People
+| Field      | Type   | Description | Example         |
+|------------|--------|-------------|-----------------|
+| Name       | string | -           | John C. Reilly  |
+| UID        | string | -           | cr38000sddfs0sebc396d74d213343445d |
+| Birthday   | string | -           | 1965-05-24 |
+| Nationality | string | -           | American |
+| PlaceOfBirth| string | -           | Chicago, Illinois, USA |
+| Gender     | string | -           | `Male` `Female` `null` |
+| Race       | string | -           | White or Caucasian (Non-Hispanic) |
+| Active     | bolean | -           | `true` `false` |
+| Active     | bolean | -           | `true` `false` |
+| Image      | string | -           | <img src="https://www.streamdiscover.com/person.png"/> |
+| Akas       | array   | List of localized name for different regions. | [View More In Akas](#people-akas) |
+
+### People-Akas
+| Field    | Type   | Description | Example    |
+|----------|--------|-------------|------------|
+| Language | string | ISOAlpha2   | bg         |
+| Name     | string | -           | Джон Си Райли |
