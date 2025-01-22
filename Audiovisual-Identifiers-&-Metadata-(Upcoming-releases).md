@@ -1,4 +1,4 @@
-The following document shows the schemas that we will have in the next updates of the `Audiovisual Identifiers & Metadata` product, estimated ETA February 10, 2024.
+The following document shows the schemas that we will have in the next updates of the `Audiovisual Identifiers & Metadata` product, estimated ETA February 28, 2025.
 
 -------
 
