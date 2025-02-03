@@ -150,6 +150,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Duration | integer | Duration of the event in minutes. | 120 |
 | Venue | string | Venue in which the event will take place. | Estádio do Maracanã |
 | Location | string | Country or city in which the event will take place. | Texas |
+| Provider | string | Who distributes this event. | ESPN+ |
 | GMT | integer | GMT timezone offset. | -4 |
 | Packages | array | Revenue models assiciated with the event. | [View More In Packages](#packages) |
 
