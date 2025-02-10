@@ -184,25 +184,14 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Field           | Type    | Description                                            | Example                  |
 |-----------------|---------|--------------------------------------------------------|--------------------------|
 | UID             | string  | Hash identifying the movie or series universally.      | f6343770f9212ebc396d74d21354ad33 |
-| Provider        | string  | Identifies the source of the ID.                       | tmdb                     |
-| ID              | string  | The ID from the external provider.                     | 181812                   |
 | Popularity      | integer | Popularity score in the external provider.             | 68.87                    |
-| MetacriticScore | integer | Metacritic score as shown in the external provider.    | `null`                   |
 | CreatedAt       | string  | Indicates when the record was created in our database. | 2024-04-21T00:00:00Z     |
 
 ## SourcesRatings
 | Field     | Type    | Description                                            | Example                  |
 |-----------|---------|--------------------------------------------------------|--------------------------|
 | UID       | string  | Hash identifying the movie or series universally.      | f6343770f9212ebc396d74d21354ad33 |
-| Provider  | string  | Identifies the source of the ID.                       | imdb                     |
-| ID        | string  | The ID from the external provider.                     | tt2527338                |
 | Votes     | integer | Amount of votes in the external provider.              | 492415                   |
 | Score     | number  | Average score in the external provider.                | 6.4                      |
 | CreatedAt | string  | Indicates when the record was created in our database. | 2024-04-21T00:00:00Z     |
 
-# Table Visualization & Data Relationships
-We include tables to clearly visualize the relationships and key fields in each JSONL file and analyze how the various files interrelate to provide a complete view of the overall `Audiovisual Identifiers & Metadata` product data model.
-
-You can obtain the relationships between all BB Media products in this [link](/File%20Relationships/relationships.md).
-
-![Audiovisual Identifier   Metadata (1)](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/e26de2c4-e3cf-458d-b030-55b4d5fdf2e7)
