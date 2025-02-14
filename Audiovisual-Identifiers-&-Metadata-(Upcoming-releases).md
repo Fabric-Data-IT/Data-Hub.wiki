@@ -63,7 +63,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Synopsis      | array   | List of synopsis and their languages            | [View More In Synopsis](#synopsis) |
 | Images        | array   | URLs to different kinds of images.              | [View More In Images](#images) |
 | Videos        | array   | Trailers or other promotional videos.           | [View More In Videos](#videos) |
-| OriginalLanguage | string   | Origianl Language.                          | "en"     |
+| OriginalLanguage | string   | Original Language.                          | "en"     |
 | Languages     | array   | Languages used in the title.                    | ["en"]      |
 | ReleaseYears  | array   | List of release years by territory.             | [View More In ReleaseYears](#releaseyears) |
 | ReleaseDate   | string  | Global release day                              | 2019-12-18  |
@@ -74,7 +74,6 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Status        | string  | Content status.                                 | `null` `Planned` `Pilot` `In Production` `Returning` `Canceled` `Ended` |
 | Type          | string  | Content type.                                   | `Movie` `TV Show` `Episode`  |
 | IsAdult       | boolean | Flag indicating whether the title is for adult audiences. | `true` `false` |
-| Franchise     | string  | Name of the franchise the title belongs to.     | `null`         |
 | Scripted      | boolean | -                                               | `true` `false` |
 | Seasons       | array   | -                                               | [View More In Seasons](#seasons) |
 | Episode       | integer | -                                               | 1 |
@@ -152,7 +151,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Field           | Type    | Description                                            | Example                  |
 |-----------------|---------|--------------------------------------------------------|--------------------------|
 | UID             | string  | Hash identifying.                                      | f6343770f9212ebc396d74d21354ad33 |
-| Popularity      | integer | Popularity score in the external provider.             | 68.87                    |
+| Popularity      | integer | Popularity score.                                      | 68.87                    |
 | Type            | string  | -                                                      | `Movie` `TV Show` `Episode` `Person`  |
 | CreatedAt       | string  | Indicates when the record was created in our database. | 2024-04-21T00:00:00Z     |
 
@@ -161,8 +160,8 @@ We provide a detailed description of the files contained in the `Sources` folder
 |-----------|---------|--------------------------------------------------------|--------------------------|
 | UID       | string  | Hash identifying.                                      | f6343770f9212ebc396d74d21354ad33 |
 | Type      | string  | -                                                      | `Movie` `TV Show` `Episode` `Person`  |
-| Votes     | integer | Amount of votes in the external provider.              | 492415                   |
-| Score     | number  | Average score in the external provider.                | 6.4                      |
+| Votes     | integer | Amount of votes.                                       | 492415                   |
+| Score     | number  | Average score.                                         | 6.4                      |
 | CreatedAt | string  | Indicates when the record was created in our database. | 2024-04-21T00:00:00Z     |
 
 ## People
