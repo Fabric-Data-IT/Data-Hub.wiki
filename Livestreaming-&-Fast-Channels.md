@@ -195,7 +195,7 @@ We are moving forward in our live sporting events project. We are currently adap
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
 | `@type` | String | Type of the entity | SportsTeam |
-| `name` | String | Name of the team or player | Seattle Mariners |
+| `name` | Array | Name of the team or players | Seattle Mariners |
 | `sport` | String | Sport played by the team | Baseball |
 | `logo` | String | Logo the team or player | <img src="https://dlv.nyc3.cdn.digitaloceanspaces.com/sports/teams/mlb_seattle_mariners.png" height=80/> |
 
