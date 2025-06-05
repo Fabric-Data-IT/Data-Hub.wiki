@@ -137,6 +137,23 @@ Explore the breadth of live streaming and FAST channels with BB Media's dual-lev
 
 ***
 
+## Online Audits
+🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Online-Audits).
+
+Piracy platforms coverage and analysis, focusing on the LATAM region.
+
+Provides piracy platforms data and explores the titles available on these platforms. This service is essential for understanding the piracy landscape and its impact on the media industry.
+
+### Features
+- Piracy platforms analysis
+- Titles level piracy platforms data
+
+### Updates & Coverage
+- Monthly updates
+- Focused on LATAM piracy platforms
+
+***
+
 ## Online Media Essentials
 🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Online-Media-Essentials).
 
