@@ -39,7 +39,7 @@ We provide a detailed description of the files contained in the `Online audits` 
 | `Ip` | string | IP | `111.11.11.111, 222.22.222.222` |
 | `ServerLocation` | string | Server location country | `US` |
 | `HostServers` | string | Host | `ServerHostName, Inc.` |
-| `CountryRanking` | integer | Web traffic ranking by country | 273 |
+| `CountryRanking` | array(dict) | Country-level web traffic ranking | [{Country:Brazil, Rank:1}, {Country:Argentina, Rank:2}, {Country:Mexico, Rank:3}] |
 
 ## Piracy Platforms Scraping
 
@@ -47,13 +47,13 @@ We provide a detailed description of the files contained in the `Online audits` 
 |-------|------|-------------|---------|
 | `Date` | string | Data creation date, YYYY-MM-DD | `2025-06-01` |
 | `PlatformCode` | string | Platform code | `cuevanacom` |
+| `Permalink` | string | Title URL in platform | `https://cuevana.com/movie/avengers-endgame` |
 | `UID` | string | Unique identifier | `5f4d9e2a3ac0479d8b6c` |
 | `Title` | string | Title | `Avengers: Endgame` |
 | `OriginalTitle` | string | Original title | `Avengers: Endgame` |
 | `ContentType` | string | Content type of the title `Movie` or `Series` | `Movie` |
 | `Year` | integer | Release year | `2019` |
 | `IMDbId` | string | IMDB Id identifier | `tt4154796` |
-| `Permalink` | string | Title URL in platform | `https://cuevana.com/movie/avengers-endgame` |
 | `Genres` | string | Associated Genres | `Action, Sci-Fi` |
 | `ReleaseDate` | string | Title release date, YYYY-MM-DD | `2019-04-26` |
 | `PrimaryCountry` | string | Primary production country | `US` |
