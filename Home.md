@@ -1,39 +1,15 @@
 <p align="center">
 <image
-  src="https://github.com/BB-Media-IT/.github/assets/4085605/c08bf803-09ca-420c-b728-8f6ea85b3aa2"
+  src="https://github.com/user-attachments/assets/dab09d62-2337-40eb-a069-81bf0f0c6aa2"
   height=200
   margin=0>
 </p>
 
-# BB Media
-Award Winning Data Science Company, specialized in Media & Entertainment for over 36 years.
-We study how markets evolve in any of their formats and screens, developing primary survey methodologies for linear and non-linear measurement of content.
-We are focused. We are experts. We innovate. We act fast. We are thorough. We deliver.
+# Fabric
 
-<p align="center">
-<image
-  src="https://github.com/BB-Media-IT/ClientScriptHub/assets/4085605/46558862-529d-4dec-a7a8-7d956fec88f3"
-  height=120
-  margin=0>
-</p>
+At Fabric we provide the entertainment industry with the world's best data and operations solutions, helping them to connect people with the content that they love. Since Fabric’s inception we have been intensely focused on bringing clarity and unity to the media supply chain, and providing the crucial source-of-truth that is the bedrock for any data-driven enterprise. 
 
-# Companies that trust us
-![LOGOS para ambos fondos](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/c8f99cf8-b1d0-474b-a121-c669cf1de841)
-
-
-# BB Media coverage
-
-<p align="center">
-<h3 align="center">SUPPLY</h3>
-</p>
-
-![Supply](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/8f231193-0fed-4aba-ad20-7cc40e698891)
-
-<p align="center">
-<h3 align="center">DEMAND</h3>
-</p>
-
-![Demand](https://github.com/BB-Media-IT/Data-Hub/assets/4085605/6c863b95-e5fc-4c28-874d-c4e3cb224b67)
+Today Fabric is a market leader in scheduling, metadata management and content data, with a wealth of integrations, partnerships and experience with organizations across the entirety of the media and entertainment ecosystem.
 
 # Data Hub
 Welcome to your go-to resource for media insights and data analytics, housed securely in our S3 Data Lake! Our Data Hub serves as a central repository for comprehensive data and in-depth analysis across a spectrum of streaming services and media content. Whether you're diving into market trends, scouting for content availability, or exploring strategic media insights, our Data Hub provides a suite of projects tailored to meet a diverse range of needs within the media landscape.
