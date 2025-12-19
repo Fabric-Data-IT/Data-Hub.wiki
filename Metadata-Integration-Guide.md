@@ -65,10 +65,12 @@ If the `Type` field is set to `episode`, the following fields become **mandatory
   "Synopsis": "A veteran explorer must return to the jungle...",
   "IsOriginal": true
 }
+```
 
 ```csv
 Id,Title,Type,Year,Deeplinks,Directors,Cast,Packages,IsOriginal
 "content-998877","The Great Return","movie",2025,"[https://platform.com/watch/998877](https://platform.com/watch/998877)","Lucía Fernández","Carlos Ruiz, Elena Guerin","Premium",true
+```
 
 ```xml
 <Content>
@@ -84,3 +86,4 @@ Id,Title,Type,Year,Deeplinks,Directors,Cast,Packages,IsOriginal
     <Packages>Premium</Packages>
     <IsOriginal>true</IsOriginal>
 </Content>
+```
