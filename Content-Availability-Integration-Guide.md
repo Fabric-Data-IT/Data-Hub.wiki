@@ -6,7 +6,7 @@ This technical documentation is intended for content partners to standardize the
 
 To streamline the ingestion process, we offer technical flexibility regarding data reception:
 
-* **Supported Formats:** `JSON`, `CSV`, and `XML`.
+* **Supported Formats:** `JSON`, `CSV`, and `XML`(Others Contact us).
 * **Delivery Method:** We provide a dedicated **Amazon S3** environment for file uploads.
 * **Access & Security:** We can adapt to various security schemas and access types, including IAM Roles, Bucket Policies, or specific Access Keys.
 
@@ -21,7 +21,7 @@ These fields are strictly required for the content to be correctly processed and
 | Field | Type | Description |
 | :--- | :--- | :--- |
 | `Id` | String | Unique identifier of the content within the partner's platform. |
-| `Deeplinks` | Array/URL | Direct links to the content for Web, iOS, Android, or CTV. |
+| `Deeplinks` | Object/String | Direct links to the content for Web, iOS, Android, or CTV. |
 | `Title` | String | Official title of the work. |
 | `Type` | String | Content category: `movie`, `series`, or `episode`. |
 | `Year` | Integer | Original release year. |
@@ -57,10 +57,10 @@ If the `Type` field is set to `episode`, the following fields become **mandatory
   "Title": "The Great Return",
   "Type": "movie",
   "Year": 2025,
-  "Deeplinks": ["[https://platform.com/watch/998877](https://platform.com/watch/998877)"],
+  "Deeplinks": "https://platform.com/watch/998877",
   "Directors": ["Lucía Fernández"],
   "Cast": ["Carlos Ruiz", "Elena Guerin"],
-  "Packages": ["Premium"],
+  "Packages": ["SVOD"],
   "Genres": ["Action", "Adventure"],
   "Synopsis": "A veteran explorer must return to the jungle...",
   "IsOriginal": true
@@ -69,7 +69,7 @@ If the `Type` field is set to `episode`, the following fields become **mandatory
 
 ```csv
 Id,Title,Type,Year,Deeplinks,Directors,Cast,Packages,IsOriginal
-"content-998877","The Great Return","movie",2025,"[https://platform.com/watch/998877](https://platform.com/watch/998877)","Lucía Fernández","Carlos Ruiz, Elena Guerin","Premium",true
+"content-998877","The Great Return","movie",2025,"https://platform.com/watch/998877","Lucía Fernández","Carlos Ruiz, Elena Guerin","SVOD",true
 ```
 
 ```xml
@@ -79,11 +79,11 @@ Id,Title,Type,Year,Deeplinks,Directors,Cast,Packages,IsOriginal
     <Type>movie</Type>
     <Year>2025</Year>
     <Deeplinks>
-        <Link>[https://platform.com/watch/998877](https://platform.com/watch/998877)</Link>
+        <Link>https://platform.com/watch/998877</Link>
     </Deeplinks>
     <Directors>Lucía Fernández</Directors>
     <Cast>Carlos Ruiz, Elena Guerin</Cast>
-    <Packages>Premium</Packages>
+    <Packages>SVOD</Packages>
     <IsOriginal>true</IsOriginal>
 </Content>
 ```
