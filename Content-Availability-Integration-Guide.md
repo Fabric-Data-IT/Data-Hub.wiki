@@ -1,7 +1,5 @@
 This technical documentation is intended for content partners to standardize the delivery of catalog and availability information into the **Data Hub**.
 
----
-
 ## Delivery Infrastructure & Formats
 
 To streamline the ingestion process, we offer technical flexibility regarding data reception:
@@ -11,11 +9,10 @@ To streamline the ingestion process, we offer technical flexibility regarding da
 * **Access & Security:** We can adapt to various security schemas and access types, including IAM Roles, Bucket Policies, or specific Access Keys.
 
 ## Streaming Availability
----
 
-## Data Schema Definition
+### Data Schema Definition
 
-### Mandatory Variables
+#### Mandatory Variables
 These fields are strictly required for the content to be correctly processed and indexed.
 
 | Field | Type | Description |
@@ -29,7 +26,7 @@ These fields are strictly required for the content to be correctly processed and
 | `Cast` | Array/String | Main cast or lead actors. |
 | `Packages` | Array/String | Subscription plans where the content is available (e.g., "Basic", "Premium"). |
 
-### Complementary Variables
+#### Complementary Variables
 Additional fields that improve SEO, discovery, and recommendation accuracy.
 
 | Field | Type | Description |
@@ -38,7 +35,7 @@ Additional fields that improve SEO, discovery, and recommendation accuracy.
 | `Synopsis` | String | Detailed plot summary or description. |
 | `IsOriginal` | Boolean | Defines if the content is an original production of the platform (`true`/`false`). |
 
-### Episode-Specific Variables
+#### Episode-Specific Variables
 If the `Type` field is set to `episode`, the following fields become **mandatory**:
 
 | Field | Type | Description |
@@ -46,11 +43,9 @@ If the `Type` field is set to `episode`, the following fields become **mandatory
 | `EpisodeNumber` | Integer | The episode number within the season. |
 | `SeasonNumber` | Integer | The season number to which the episode belongs. |
 
----
+### Format Examples
 
-## Format Examples
-
-### JSON (Recommended)
+#### JSON (Recommended)
 ```json
 {
   "Id": "content-998877",
@@ -66,12 +61,13 @@ If the `Type` field is set to `episode`, the following fields become **mandatory
   "IsOriginal": true
 }
 ```
-
+#### CSV or TSV
 ```csv
 Id,Title,Type,Year,Deeplinks,Directors,Cast,Packages,IsOriginal
 "content-998877","The Great Return","movie",2025,"https://platform.com/watch/998877","Lucía Fernández","Carlos Ruiz, Elena Guerin","SVOD",true
 ```
 
+#### XML
 ```xml
 <Content>
     <Id>content-998877</Id>
