@@ -2,7 +2,7 @@ This technical documentation is intended for content partners to standardize the
 
 ---
 
-## 1. Delivery Infrastructure & Formats
+## Delivery Infrastructure & Formats
 
 To streamline the ingestion process, we offer technical flexibility regarding data reception:
 
@@ -13,9 +13,9 @@ To streamline the ingestion process, we offer technical flexibility regarding da
 ## Streaming Availability
 ---
 
-## 2. Data Schema Definition
+## Data Schema Definition
 
-### 2.1 Mandatory Variables
+### Mandatory Variables
 These fields are strictly required for the content to be correctly processed and indexed.
 
 | Field | Type | Description |
@@ -29,7 +29,7 @@ These fields are strictly required for the content to be correctly processed and
 | `Cast` | Array/String | Main cast or lead actors. |
 | `Packages` | Array/String | Subscription plans where the content is available (e.g., "Basic", "Premium"). |
 
-### 2.2 Complementary Variables
+### Complementary Variables
 Additional fields that improve SEO, discovery, and recommendation accuracy.
 
 | Field | Type | Description |
@@ -38,7 +38,7 @@ Additional fields that improve SEO, discovery, and recommendation accuracy.
 | `Synopsis` | String | Detailed plot summary or description. |
 | `IsOriginal` | Boolean | Defines if the content is an original production of the platform (`true`/`false`). |
 
-### 2.3 Episode-Specific Variables
+### Episode-Specific Variables
 If the `Type` field is set to `episode`, the following fields become **mandatory**:
 
 | Field | Type | Description |
@@ -48,7 +48,7 @@ If the `Type` field is set to `episode`, the following fields become **mandatory
 
 ---
 
-## 3. Format Examples
+## Format Examples
 
 ### JSON (Recommended)
 ```json
