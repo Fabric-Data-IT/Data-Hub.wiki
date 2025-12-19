@@ -24,7 +24,7 @@ These fields are strictly required for the content to be correctly processed and
 | `Year` | Integer | Original release year. |
 | `Directors` | Array/String | Director(s) of the content. |
 | `Cast` | Array/String | Main cast or lead actors. |
-| `Packages` | Array/String | Subscription plans where the content is available (e.g., "Basic", "Premium"). |
+| `Packages` | Array/String | Subscription plans where the content is available (e.g., "SVOD", "TVOD", "AVOD"). |
 
 #### Complementary Variables
 Additional fields that improve SEO, discovery, and recommendation accuracy.
