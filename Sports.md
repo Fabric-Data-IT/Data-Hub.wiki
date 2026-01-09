@@ -25,3 +25,43 @@ We are moving forward in our live sporting events project. We are currently adap
 | `location` | Object | The location of the event, described further in nested dictionary. | [View More In location](#nested-within-location) |
 | `offers` | Object | Offers related to the event, including pricing and URLs, described further in nested dictionary. | [View More In offers](#nested-within-offers) |
 | `audience` | Object | The intended audience for the event. | Sports Fans |
+
+### Nested within organizer
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| `@type` | String | Type of the entity | Organization |
+| `name` | String | Name of the Organizer | MLB |
+| `year` | Integer | Year of the Competition | 2024 |
+| `description` | String | Description of the Competion | 2024 World Series |
+| `logo` | String | Logo of the Organizer | <img src="https://dlv.nyc3.cdn.digitaloceanspaces.com/sports/events/bb_logo_mlb.png" height=80>
+
+### Nested within `awayTeam` and `homeTeam`
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| `@type` | String | Type of the entity | SportsTeam |
+| `name` | Array | Name of the team or players | Seattle Mariners |
+| `sport` | String | Sport played by the team | Baseball |
+| `logo` | String | Logo the team or player | <img sr
+
+### Nested within `location`
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| `@type` | String | Type. | SportsActivityLocation |
+| `name` | String | The name of the location | Globe Life Field |
+
+### Nested within `offers`
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| `@type` | String | Type. | AggregateOffer |
+| `highPrice` | Number | The highest price of the offers, if available. | `null` |
+| `lowPrice` | Number | The lowest price of the offers, if available. | `null` |
+| `offerCount` | Number | The count of distinct offers available. | 2 |
+| `offers` | Array | Array of individual offers, each described further. | [View More In offers](#nested-within-individual-offers-in-offers) |
+
+### Nested within individual `offers` in `offers`
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| `@type` | String | Type. | Offer |
+| `name` | String | Name of the offer. | Amazon Prime Video |
+| `url` | URL as string | URL where the offer can be accessed. | https://watch.amazon.com/detail?gti=amzn1.dv.gti.01ab1375-a637-4662-a3b9-84940f16764f |
+
