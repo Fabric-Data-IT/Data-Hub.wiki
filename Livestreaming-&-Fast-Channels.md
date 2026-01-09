@@ -1,5 +1,5 @@
-This document details the schemas used to manage the data for the `Livestreaming & Fast Channels` product. During the delivery process, a specific S3 Bucket is generated for each client. In each of these buckets, we have three main folders that contain 
-JSONL format files. These folders are organized as follows: `channels`, `contents`, `schedule`, `events` and `sports`. Additionally, within each of these main folders, there is a subfolder called `latest`, where the latest snapshot from each streaming platform surveyed and 
+This document details the schemas used to manage the data for the `Livestreaming & Fast Channels` product. During the delivery process, a specific S3 Bucket is generated for each client. In each of these buckets, we have four main folders that contain 
+JSONL format files. These folders are organized as follows: `channels`, `contents`, `schedule` and `events`. Additionally, within each of these main folders, there is a subfolder called `latest`, where the latest snapshot from each streaming platform surveyed and 
 contracted by the client is stored.
 
 # Document Structure
@@ -31,7 +31,11 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 # File Description
 We provide a detailed description of the files contained in the `Sources` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Livestreaming%20%26%20Fast%20Channels).
 
+# Payload Structure
+The retrieved information is organized into different "payloads," each with its own specific fields and logic. Consequently, even if a channel payload and a content payload share a field with the same name, it does not mean they follow the same criteria or data format.
+
 ## channels
+Data regarding the platform’s channels.
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
 | PlatformNumberId | integer | ID for the platform. The ID refers to the platform across all available territories. | 755 |
@@ -69,11 +73,13 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Url | string | Direct URL for the image. | <img src="https://images.pluto.tv/channels/569546031a619b8f07ce6e25/logo.png?fit=fill&fm=png&h=80&w=280" height=60> |
 
 ### Packages
+
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
-| Type | string | Type of business model (transaction-vod, subscription-vod, validated-vod, tv-everywhere, free-vod). | free-vod |
+| Type | string | Type of business model: Free-VOD: Content available for free (with or without ads) on a permanent basis. This does not include free trials or temporary promotional periods. It must not require credit or debit card registration at any point. Subscription-VOD (SVOD): Requires an active monthly or annual subscription. TV-Everywhere: Content that requires authentication via a cable TV provider. Validated-VOD: Requires a subscription to a phone or internet service provider, or external credentials (e.g., a library PIN). Transaction-VOD (TVOD): Content that requires a specific one-time payment, such as a purchase, rental, or the use of site-specific credits.. | free-vod |
 
 ## contents
+Detailed metadata associated with the scheduled content.
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
 | PlatformNumberId | integer | ID for the platform. The ID refers to the platform across all available territories.  | 755 |
@@ -100,6 +106,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Packages | array | Revenue models assiciated with the content. | [View More In Packages](#packages) |
 
 ## schedule
+Data representing the platform’s programming grid (EPG).
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
 | PlatformNumberId | integer | ID for the platform. The ID refers to the platform across all available territories. | 755 |
@@ -113,7 +120,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | ContentId | string | Unique identifier for the content associated with the payload. | 63b67c9bbc65210013550c75 |
 | ContentTitle | string | Title of Content | KCAL News 5pm |
 | ContentMetadata | bool | This Content payload exists in the contents collection if it has more metadata than just ContentId and ContentTitle. | `false` `true` |
-| Type | string | Type of the payload. placeholder: No schedule data available. | schedule |
+| Type | string | Type of the payload. It can be "schedule" or "placeholder". Placeholder means no schedule data available.| schedule |
 | Subtitles | array | Subtitles available for the content. | ["English","Spanish"] |
 | Dubbed | array | Spoken languages available for the content. | ["English","Spanish"] |
 | ClosedCaption | boolean | Whether closed captions are available. | `false` `true` `null` |
@@ -126,6 +133,7 @@ We provide a detailed description of the files contained in the `Sources` folder
 | GMT | integer | GMT timezone offset. | -4 |
 
 ## events
+ Data regarding platform-specific events. Typically independent content that is not shown within the grid.
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
 | PlatformNumberId | integer | ID for the platform. The ID refers to the platform across all available territories. | 736 |
