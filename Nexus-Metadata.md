@@ -60,7 +60,7 @@ Maps universal identifiers to external provider IDs. This dataset enables cross-
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
 | UID | string | The ID created by BB which identifies a group of external IDs. | `799d839f48e1f7992a32d64d77ee6c24` |
-| Provider | string | Identifies the source of the ID. Enum: `imdb`, `tmdb`, `tvdb`, `eidr`, `douban`, `filmweb`. | `"imdb"` |
+| Provider | string | Identifies the source of the ID. Enum: `imdb`, `tmdb`, `tvdb`, `eidr`, `douban`, `filmweb`. | `imdb` |
 | ID | string | The ID from the external provider. | `tt34385331` |
 | Type | string | The type assigned by the external provider. Enum: `Movie`, `Tv Show`, `Episode`. | `"Movie"` |
 | CreatedAt | string (date-time) | The time when the ID was inserted in the database. | `2017-07-21T17:32:28Z` |
