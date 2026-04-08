@@ -12,6 +12,9 @@ Each client receives a dedicated S3 bucket containing the Nexus data. The genera
 
 ```
 s3://bucket-client/Sources/Nexus/
+├── ExternalIds/
+│   └── latest/
+│       └── external_ids.jsonl
 ├── ReleaseDate/
 │   └── latest/
 │       └── release_date.jsonl
@@ -37,6 +40,33 @@ The update of data in the S3 Bucket is **weekly**. The scope is defined accordin
 ---
 
 ## File Description
+
+### ExternalIds (BBIDs)
+
+Maps universal identifiers to external provider IDs. This dataset enables cross-referencing content across multiple platforms and databases using standardized identifiers.
+
+**File:** `external_ids.jsonl`
+**Location:** `Sources/Nexus/ExternalIds/latest/`
+
+#### ExternalIds Schema
+
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| UID | string | The ID created by BB which identifies a group of external IDs. | `799d839f48e1f7992a32d64d77ee6c24` |
+| ExternalIds | array | List of external provider identifiers associated with this content. | See below |
+
+#### ExternalIds (nested)
+
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| UID | string | The ID created by BB which identifies a group of external IDs. | `799d839f48e1f7992a32d64d77ee6c24` |
+| Provider | string | Identifies the source of the ID. Enum: `imdb`, `tmdb`, `tvdb`, `eidr`, `douban`, `filmweb`. | `"imdb"` |
+| ID | string | The ID from the external provider. | `tt34385331` |
+| Type | string | The type assigned by the external provider. Enum: `Movie`, `Tv Show`, `Episode`. | `"Movie"` |
+| CreatedAt | string (date-time) | The time when the ID was inserted in the database. | `"2017-07-21T17:32:28Z"` |
+| UpdatedAt | string (date-time) | The time when the ID was last updated in the database. | `"2017-07-21T17:32:28Z"` |
+
+---
 
 ### ReleaseDate
 
