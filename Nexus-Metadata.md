@@ -97,6 +97,7 @@ Contains the original release date and country-specific release dates for audiov
 
 | Dataset | Description | Status |
 |---------|-------------|--------|
+| External Ids | Universal BB identifiers mapped to external provider IDs (IMDb, TMDb, TVDb, EIDR, Douban, Filmweb). | Available |
 | Release Date | Original and country-specific release dates for audiovisual content. | Available |
 
 > Additional datasets will be incorporated into Nexus Metadata progressively. This page will be updated as new schemas are released.
