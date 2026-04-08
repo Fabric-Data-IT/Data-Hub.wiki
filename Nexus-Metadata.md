@@ -63,8 +63,8 @@ Maps universal identifiers to external provider IDs. This dataset enables cross-
 | Provider | string | Identifies the source of the ID. Enum: `imdb`, `tmdb`, `tvdb`, `eidr`, `douban`, `filmweb`. | `"imdb"` |
 | ID | string | The ID from the external provider. | `tt34385331` |
 | Type | string | The type assigned by the external provider. Enum: `Movie`, `Tv Show`, `Episode`. | `"Movie"` |
-| CreatedAt | string (date-time) | The time when the ID was inserted in the database. | `"2017-07-21T17:32:28Z"` |
-| UpdatedAt | string (date-time) | The time when the ID was last updated in the database. | `"2017-07-21T17:32:28Z"` |
+| CreatedAt | string (date-time) | The time when the ID was inserted in the database. | `2017-07-21T17:32:28Z` |
+| UpdatedAt | string (date-time) | The time when the ID was last updated in the database. | `2017-07-21T17:32:28Z` |
 
 ---
 
