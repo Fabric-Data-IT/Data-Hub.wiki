@@ -88,8 +88,9 @@ Contains the original release date and country-specific release dates for audiov
 
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
-| Country | string (ISO 3166-1 alpha-2) | The country code in ISO 3166-1 alpha-2 format. | `IT` |
-| Date | string (date) | The release date in the specified country in `YYYY-MM-DD` format. | `2026-03-02` |
+| Country | string (ISO 3166-1 alpha-2) | The country code in ISO 3166-1 alpha-2 format. | `"US"` |
+| Date | string (date) | The release date in the specified country in `YYYY-MM-DD` format. | `"2024-06-01"` |
+| Type | string (enum) | The type of release event as reported by the source. One of: `On_Demand_Release`, `Theatrical_Limited_Release`, `Digital`, `Theatrical_Wide_Release`, `Physical`, `Show_Release`, `TV`, `Premiere`, `Festival`. | `"Show_Release"` |
 
 ---
 
