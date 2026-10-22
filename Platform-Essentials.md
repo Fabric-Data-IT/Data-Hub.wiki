@@ -1,6 +1,6 @@
 Currently, we do not have the data available in S3, but we have exceptional dashboards that offer valuable insights. We are actively working to provide the data in S3 in the near future.
 
-If you wish to access these dashboards and explore the insights we offer, please send an [email](mailto:hello@bb-media.com) requesting a demo to our team.We are delighted to help you discover the value our dashboards can bring to your analysis.
+If you wish to access these dashboards and explore the insights we offer, please send an [email](mailto:ask@fabricdata.com) requesting a demo to our team.We are delighted to help you discover the value our dashboards can bring to your analysis.
 
 
 ## Features
@@ -9,8 +9,8 @@ If you wish to access these dashboards and explore the insights we offer, please
 - **Analysis of all active platforms.**
 
 ## Updates & Coverage
-- **+400,000 identified presences.**
-- **+22,000 analyzed platforms.**
+- **1,004 streaming services profiled (581 currently live).**
+- **250 countries and territories.**
 - **Weekly update.**
 - **Constant search for new platforms.**
 

@@ -18,12 +18,10 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 - The update of the data in S3 Bucket is defined according to the needs of each customer.
 - The scope is defined according to the needs of each customer.
 
-🚀 You can get a weekly updated demo by connecting to the following Bucket `s3://bb-media-data/ppb/` using AWS CLI or any software and the endpoint parameter `--endpoint https://nyc3.digitaloceanspaces.com`.
-
->**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/ppb/ /Demo/BB-Media --recursive`
+🚀 A weekly updated demo dataset is available on request: ask@fabricdata.com.
 
 # File Description
-We provide a detailed description of the files contained in the `PPB` folder, explaining the structure and type of data each one manages. If you want to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Prices%2C%20Plans%20%26%20Bundles).
+We provide a detailed description of the files contained in the `PPB` folder, explaining the structure and type of data each one manages. If you want to see the schemas in YAML, [click here](https://github.com/Fabric-Data-IT/Data-Hub/tree/main/Prices%2C%20Plans%20%26%20Bundles).
 
 ## Platforms
 | Field          | Type     | Description                                  | Example    |

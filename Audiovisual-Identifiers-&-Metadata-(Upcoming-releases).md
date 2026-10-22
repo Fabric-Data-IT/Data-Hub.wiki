@@ -21,12 +21,10 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 - The update of data in S3 Bucket is daily. 
 - The scope is defined according to the needs of each customer, guaranteeing at least `Metadata BB`.
 
-🚀 You can get a weekly updated demo by connecting to the following Bucket `s3://bb-media-data/audiovisual-identifier-and-metadata/` using AWS CLI or any software and the endpoint parameter `--endpoint https://nyc3.digitaloceanspaces.com`.
-
->**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/audiovisual-identifier-and-metadata/ /Demo/BB-Media --recursive`
+🚀 A weekly updated demo dataset is available on request: ask@fabricdata.com.
 
 # File Description
-We provide a detailed description of the files contained in the `Sources` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Audiovisual%20Identifiers%20%26%20Metadata).
+We provide a detailed description of the files contained in the `Sources` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/Fabric-Data-IT/Data-Hub/tree/main/Audiovisual%20Identifiers%20%26%20Metadata).
 
 ## BBIDs
 | Field        | Type   | Description                                                               | Example                          |

@@ -16,12 +16,10 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 ### Update frequency and scope
 - The update of data in S3 Bucket is weekly. 
 
-🚀 You can get a weekly updated demo by connecting to the following Bucket `s3://bb-media-data/awards/` using AWS CLI or any software and the endpoint parameter `--endpoint https://nyc3.digitaloceanspaces.com`.
-
->**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/awards/ /Demo/BB-Media --recursive`
+🚀 A weekly updated demo dataset is available on request: ask@fabricdata.com.
 
 # File Description
-We provide a detailed description of the files contained in the `Awards` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Awards).
+We provide a detailed description of the files contained in the `Awards` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/Fabric-Data-IT/Data-Hub/tree/main/Awards).
 
 ## Awards
 Field           | Type    | Description                                                    | Example 
@@ -36,11 +34,11 @@ WinnerOrNominee | string  | Winner or Nominee. | `Nominee` `Winner`
 Title           | string  | Title of content. | Mad Bastards 
 EpisodeTitle    | string  | Episode title | `null`
 CotentType      | string  | Content Type | `movie` `series`
-ImdbIdContent   | string  | IMDb Id | tt1787758
+ImdbIdContent   | string  | External content identifier | -
 DataPerson      | array   | Nominated data | [View More In DataPerson](#dataperson)
 
 ### DataPerson
 Field  | Type   | Description              | Example 
 -------|--------|--------------------------|--- 
 Name   | string | Name of person | Bob Connolly 
-ImdbId | string | IMDb Id of person | nm0175264  
+ImdbId | string | External person identifier | -  

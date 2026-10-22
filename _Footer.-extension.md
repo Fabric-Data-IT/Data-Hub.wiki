@@ -1,1 +1,1 @@
-We're here to help! For more information and detailed pricing, please [email us](mailto:hello@bb-media.com?subject=Let%27s%20Unlock%20Amazing%20Deals%20Together!). Looking for insights rather than just raw data? We'd love to help you.
+We're here to help! For more information and detailed pricing, please [email us](mailto:ask@fabricdata.com?subject=Let%27s%20Unlock%20Amazing%20Deals%20Together!). Looking for insights rather than just raw data? We'd love to help you.

@@ -24,12 +24,10 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 - The update of the data in S3 Bucket is defined according to the needs of each customer.
 - The scope is defined according to the needs of each customer.
 
-🚀 You can get a weekly updated demo by connecting to the following Bucket `s3://bb-media-data/live-streaming/` using AWS CLI or any software and the endpoint parameter `--endpoint https://nyc3.digitaloceanspaces.com`.
-
->**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/live-streaming/ /Demo/BB-Media --recursive`
+🚀 A weekly updated demo dataset is available on request: ask@fabricdata.com.
 
 # File Description
-We provide a detailed description of the files contained in the `Sources` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Livestreaming%20%26%20Fast%20Channels).
+We provide a detailed description of the files contained in the `Sources` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/Fabric-Data-IT/Data-Hub/tree/main/Livestreaming%20%26%20Fast%20Channels).
 
 # Payload Structure
 The retrieved information is organized into different "payloads," each with its own specific fields and logic. Consequently, even if a channel payload and a content payload share a field with the same name, it does not mean they follow the same criteria or data format.

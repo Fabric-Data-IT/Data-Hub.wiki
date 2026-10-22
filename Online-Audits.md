@@ -18,7 +18,7 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 - Data in the S3 Bucket is updated monthly.
 
 # File Description
-We provide a detailed description of the files contained in the `Online audits` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Online%20Audits).
+We provide a detailed description of the files contained in the `Online audits` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/Fabric-Data-IT/Data-Hub/tree/main/Online%20Audits).
 
 ## Piracy Platforms Data
 
@@ -53,7 +53,7 @@ We provide a detailed description of the files contained in the `Online audits` 
 | `OriginalTitle` | string | Original title | `Avengers: Endgame` |
 | `ContentType` | string | Content type of the title `Movie` or `Series` | `Movie` |
 | `Year` | integer | Release year | `2019` |
-| `IMDbId` | string | IMDB Id identifier | `tt4154796` |
+| `IMDbId` | string | External content identifier | - |
 | `Genres` | string | Associated Genres | `Action, Sci-Fi` |
 | `ReleaseDate` | string | Title release date, YYYY-MM-DD | `2019-04-26` |
 | `PrimaryCountry` | string | Primary production country | `US` |

@@ -30,7 +30,7 @@ Here's what you can find in our S3 and Dashboards:
 ***
 
 ## Audiovisual Identifiers & Metadata
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Audiovisual-Identifiers-&-Metadata).
+🚀 [More information](https://github.com/Fabric-Data-IT/Data-Hub/wiki/Audiovisual-Identifiers-&-Metadata).
 
 Our advanced algorithm aims to standardize different products by unifying content identifiers, allowing for streamlined metadata across our offerings. Updated weekly, it gathers information from various sources to generate our universal identification code known as BB UID.
 
@@ -47,7 +47,7 @@ Our advanced algorithm aims to standardize different products by unifying conten
 ***
 
 ## Awards
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Awards).
+🚀 [More information](https://github.com/Fabric-Data-IT/Data-Hub/wiki/Awards).
 
 Our Awards tracking service monitors over 140 accolades in the audiovisual industry to reveal the winners and nominees among movies, series, actors, and actresses. This data is blended with streaming availability information to pinpoint which platforms feature these acclaimed titles.
 
@@ -63,7 +63,7 @@ Our Awards tracking service monitors over 140 accolades in the audiovisual indus
 ***
 
 ## Content Tracker & Coming Soon
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Content-Tracker-&-Coming-Soon).
+🚀 [More information](https://github.com/Fabric-Data-IT/Data-Hub/wiki/Content-Tracker-&-Coming-Soon).
 
 Stay ahead of the curve with our Content Tracker & Coming Soon service, meticulously curated to follow the lifecycle of content. Our analysts work tirelessly, sourcing information from Official Press Rooms and monitoring relevant news daily to provide comparative insights. We integrate normalized variables into our interactive databases for a streamlined experience.
 
@@ -80,7 +80,7 @@ Stay ahead of the curve with our Content Tracker & Coming Soon service, meticulo
 ***
 
 ## Hits
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Hits).
+🚀 [More information](https://github.com/Fabric-Data-IT/Data-Hub/wiki/Hits).
 
 Discover HITS, our groundbreaking DEMAND metric, a composite indicator designed to gauge content demand and popularity across markets and streaming services. This country-level data is enhanced with BB Media's intelligent metadata for an unmatched analytics experience.
 
@@ -97,7 +97,7 @@ Discover HITS, our groundbreaking DEMAND metric, a composite indicator designed 
 ***
 
 ## Livestreaming & Fast Channels
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Livestreaming-&-Fast-Channels).
+🚀 [More information](https://github.com/Fabric-Data-IT/Data-Hub/wiki/Livestreaming-&-Fast-Channels).
 
 Explore the breadth of live streaming and FAST channels with BB Media's dual-level analysis. First, we provide a comprehensive directory of existing channels, essential variables, and keywords. Next, we delve into the programming of leading web-based FAST streaming services, identifying major sports leagues and teams.
 
@@ -114,7 +114,7 @@ Explore the breadth of live streaming and FAST channels with BB Media's dual-lev
 ***
 
 ## Online Audits
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Online-Audits).
+🚀 [More information](https://github.com/Fabric-Data-IT/Data-Hub/wiki/Online-Audits).
 
 Piracy platforms coverage and analysis, focusing on the LATAM region.
 
@@ -131,7 +131,7 @@ Provides piracy platforms data and explores the titles available on these platfo
 ***
 
 ## Online Media Essentials
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Online-Media-Essentials).
+🚀 [More information](https://github.com/Fabric-Data-IT/Data-Hub/wiki/Online-Media-Essentials).
 
 Online surveys on the OTT market and trends, from the user's viewpoint.
 
@@ -156,7 +156,7 @@ Gain access to this essential online media consumption database and stay ahead o
 ***
 
 ## Platform Essentials
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Platform-Essentials).
+🚀 [More information](https://github.com/Fabric-Data-IT/Data-Hub/wiki/Platform-Essentials).
 
 Uncover the Ultimate Guide to Every Streaming Service Globally.
 Dive into details about platform types and genres, revenue models, launch dates, countries of origin, ownership, and much more.
@@ -167,15 +167,15 @@ Dive into details about platform types and genres, revenue models, launch dates,
 - Analysis of all active platforms.
 
 ### Updates & Coverage
-- +400,000 identified presences.
-- +22,000 analyzed platforms.
+- 1,004 streaming services profiled (581 currently live).
+- 250 countries and territories.
 - Weekly update.
 - Constant search for new platforms.
 
 ***
 
 ## Prices, Plans & Bundles
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Prices,-Plans-&-Bundles).
+🚀 [More information](https://github.com/Fabric-Data-IT/Data-Hub/wiki/Prices,-Plans-&-Bundles).
 
 Gain insights into how streaming platforms expand their user base through bundling with companies in every market. Expose their commercial strategies by monitoring real-time data on Prices, Plans, Commercial Alliances (bundles), Offers, Devices, and Functionalities. Includes screenshots capturing all surveyed variables and any changes observed.
 
@@ -192,9 +192,9 @@ Gain insights into how streaming platforms expand their user base through bundli
 ***
 
 ## Streaming Availability & Content Pulse
-🚀 [More information](https://github.com/BB-Media-IT/Data-Hub/wiki/Streaming-Availability-&-Content-Pulse).
+🚀 [More information](https://github.com/Fabric-Data-IT/Data-Hub/wiki/Streaming-Availability-&-Content-Pulse).
 
-Discover a comprehensive database of movies, series, and episodes available on-demand (OD) in more than 200 regions. Our offering includes a detailed breakdown of business models such as SVOD, AVOD, TVOD, and TVE. **Content Pulse** provides normalized metadata, while 'Streaming Availability' offers raw data, showcasing how each service communicates its content with universal IDs and enriched with BB Media’s intelligent metadata.
+Discover a comprehensive database of movies, series, and episodes available on-demand (OD) across 249 markets. Our offering includes a detailed breakdown of business models such as SVOD, AVOD, TVOD, and TVE. **Content Pulse** provides normalized metadata, while 'Streaming Availability' offers raw data, showcasing how each service communicates its content with universal IDs and enriched with BB Media’s intelligent metadata.
 
 ### Features
 - On-demand availability across countries and services
@@ -209,8 +209,8 @@ Discover a comprehensive database of movies, series, and episodes available on-d
 
 ### Updates & Coverage
 - Data is updated daily and weekly
-- +4300 Streaming Services.
-- +250 Regions
+- 581 streaming services with catalogue coverage.
+- 249 markets, for 3,656 service–market catalogues.
 - `Screengrab` Coverage on-deman
 - `Screengrab` Weekly updates
 - `Top Ten` Weekly updates to ensure the most current content rankings

@@ -24,12 +24,10 @@ Each of these folders contains a `latest` subfolder, which is periodically updat
 - The update of the data in S3 Bucket is defined according to the needs of each customer.
 - The scope is defined according to the needs of each customer.
 
-🚀 You can get a weekly updated demo by connecting to the following Bucket `s3://bb-media-data/streaming-availability/` using AWS CLI or any software and the endpoint parameter `--endpoint https://nyc3.digitaloceanspaces.com`.
-
->**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/streaming-availability/ /Demo/BB-Media --recursive`
+🚀 A weekly updated demo dataset is available on request: ask@fabricdata.com.
 
 # File Description
-We provide a detailed description of the files contained in the `Contents`, `Episodes`, `Stats` and `Platforms` folders, explaining the structure and type of data each one manages. If you want to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Streaming%20Availability%20%26%20Content%20Pulse).
+We provide a detailed description of the files contained in the `Contents`, `Episodes`, `Stats` and `Platforms` folders, explaining the structure and type of data each one manages. If you want to see the schemas in YAML, [click here](https://github.com/Fabric-Data-IT/Data-Hub/tree/main/Streaming%20Availability%20%26%20Content%20Pulse).
 
 ## Contents
 | Field                 | Type     | Description                                                                                                  | Example                            | |
@@ -123,8 +121,8 @@ We provide a detailed description of the files contained in the `Contents`, `Epi
 ### ExternalIds
 | Field       | Type   | Description                                                      | Example             |
 |-------------|--------|------------------------------------------------------------------|---------------------|
-| Provider    | string | External database provider (imdb, tmdb, tvdb, eidr).             | imdb                |
-| ID          | string | Identifier from the external database.                           | tt10954600          |
+| Provider    | string | Identifier provider.                                     | imdb                |
+| ID          | string | Identifier from the external database.                           | -                   |
 | ContentType | string | Type defined in the external database (Tv Show, Episode, Movie). | Movie               |
 
 ### Deeplinks
@@ -291,6 +289,6 @@ _If you would like to receive these files, please contact us._
 | BB Keywords               | string | Field Keywords Standardized by BB Media  | `ant man character, superhero, ant, marvel cinematic universe, shrinking`        |
 | BB Votes                  | integer | Votes | 227710                       |
 | BB Score                  | float  | Score | 6.1                          |
-| TMDB ID                   | string | TMDB ID                                | `640146`                        |
-| TVDB ID                   | string | TVDB ID                                | `132202`                      |
-| IMDb ID                   | string | IMDb ID                                | `tt10954600`                   |
+| TMDB ID                   | string | External content identifier          | -                               |
+| TVDB ID                   | string | External content identifier          | -                               |
+| IMDb ID                   | string | External content identifier          | -                               |

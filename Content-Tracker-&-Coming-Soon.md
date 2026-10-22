@@ -18,12 +18,10 @@ This folder contains a `latest` subfolder, which is periodically updated with th
 ### Update frequency and scope
 - The update of data in S3 Bucket is weekly. 
 
-🚀 You can get a weekly updated demo by connecting to the following Bucket `s3://bb-media-data/content-tracker-coming-soon/` using AWS CLI or any software and the endpoint parameter `--endpoint https://nyc3.digitaloceanspaces.com`.
-
->**Command example** `aws s3 --endpoint https://nyc3.digitaloceanspaces.com cp s3://bb-media-data/content-tracker-coming-soon/ /Demo/BB-Media --recursive`
+🚀 A weekly updated demo dataset is available on request: ask@fabricdata.com.
 
 # File Description
-We provide a detailed description of the files contained in the `Content Tracker & Coming Soon` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/BB-Media-IT/Data-Hub/tree/main/Content%20Tracker%20%26%20Coming%20Soon).
+We provide a detailed description of the files contained in the `Content Tracker & Coming Soon` folder, explaining the structure and type of data handled by each one. If you wish to see the schemas in YAML, [click here](https://github.com/Fabric-Data-IT/Data-Hub/tree/main/Content%20Tracker%20%26%20Coming%20Soon).
 
 ## ContentTracker
 
@@ -42,7 +40,7 @@ We provide a detailed description of the files contained in the `Content Tracker
 | EPISODES | integer | - | `null` |
 | GENRE | string | - | Kids & Family |
 | ID_CONTENT | integer | - | 5311 |
-| ID_IMDb | string | - | tt14014144 |
+| ID_IMDb | string | External content identifier | - |
 | ID_NEWS | integer | - | 44678 |
 | LINK | string | - | https://tvlatina.tv/tvninos/segundo-ciclo-de-jane-llegara-a-apple-tv |
 | MINUTES | integer | - | `null` |

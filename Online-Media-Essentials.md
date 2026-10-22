@@ -1,6 +1,6 @@
 Currently, we do not have the data available in S3, but we have exceptional dashboards that offer valuable insights. We are actively working to provide the data in S3 in the near future.
 
-If you wish to access these dashboards and explore the insights we offer, please send an [email](mailto:hello@bb-media.com) requesting a demo to our team.We are delighted to help you discover the value our dashboards can bring to your analysis.
+If you wish to access these dashboards and explore the insights we offer, please send an [email](mailto:ask@fabricdata.com) requesting a demo to our team.We are delighted to help you discover the value our dashboards can bring to your analysis.
 
 ## Features
 
