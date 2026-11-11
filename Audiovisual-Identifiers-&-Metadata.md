@@ -178,18 +178,29 @@ We provide a detailed description of the files contained in the `Sources` folder
 | Type     | string | -           | `Still`        |
 | ImageUrl | string | -           | <img src="https://dlv.nyc3.digitaloceanspaces.com/images/fe8vz1SEVQkwOe4XBUcFNrg6oxu-154.jpg" /> |
 
+
+
 ## SourcesPopularity
-| Field           | Type    | Description                                            | Example                  |
-|-----------------|---------|--------------------------------------------------------|--------------------------|
-| UID             | string  | Hash identifying the movie or series universally.      | f6343770f9212ebc396d74d21354ad33 |
-| Popularity      | integer | Popularity score in the external provider.             | 68.87                    |
-| CreatedAt       | string  | Indicates when the record was created in our database. | 2024-04-21T00:00:00Z     |
+
+| Field      | Type    | Description                                                                     | Example                          |
+|------------|---------|---------------------------------------------------------------------------------|----------------------------------|
+| UID        | string  | Hash identifying the movie or series universally (32 hex characters).           | f6343770f9212ebc396d74d21354ad33 |
+| ID         | integer | Identifier of the title in the external provider (TMDB id).                     | 224                              |
+| Type       | string  | Kind of title: `Movie` or `Tv Show`.                                            | Movie                            |
+| Provider   | string  | External provider the data comes from (`tmdb`).                                 | tmdb                             |
+| Popularity | number  | Popularity score in the external provider.                                      | 68.87                            |
+| CreatedAt  | string  | Indicates when the record was created in our database (ISO 8601 UTC timestamp). | 2026-10-09T11:20:18.493006Z      |
 
 ## SourcesRatings
-| Field     | Type    | Description                                            | Example                  |
-|-----------|---------|--------------------------------------------------------|--------------------------|
-| UID       | string  | Hash identifying the movie or series universally.      | f6343770f9212ebc396d74d21354ad33 |
-| Votes     | integer | Amount of votes in the external provider.              | 492415                   |
-| Score     | number  | Average score in the external provider.                | 6.4                      |
-| CreatedAt | string  | Indicates when the record was created in our database. | 2024-04-21T00:00:00Z     |
+
+| Field      | Type              | Description                                                                                                                 | Example                                  |
+|------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
+| UID        | string            | Hash identifying the movie or series universally (32 hex characters).                                                       | f6343770f9212ebc396d74d21354ad33         |
+| ID         | string \| integer | Identifier of the title in the external provider: a string for IMDb (`tt0000128`), an integer for TMDB (`224`).             | tt0000128 / 224                          |
+| Type       | string            | Kind of title: `Movie`, `Tv Show` or `Episode` (`Episode` only appears in IMDb).                                            | Movie                                    |
+| Provider   | string            | External provider the data comes from: `imdb` or `tmdb`.                                                                    | imdb                                     |
+| Votes      | integer           | Amount of votes in the external provider.                                                                                   | 492415                                   |
+| Score      | number            | Average score in the external provider (0–10).                                                                              | 6.4                                      |
+| CreatedAt  | string            | Indicates when the record was created in our database. IMDb sends a date (`YYYY-MM-DD`) and TMDB an ISO 8601 UTC timestamp. | 2026-11-08 / 2026-10-09T11:20:18.493006Z |
+
 
